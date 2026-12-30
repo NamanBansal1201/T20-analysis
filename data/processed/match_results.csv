@@ -1,0 +1,50 @@
+match_id,date,venue,city,team1,team2,toss_winner,toss_decision,winner,win_by_runs,win_by_wickets,player_of_match,stage,match_number,match
+1512719,2026-02-07,"Sinhalese Sports Club Ground, Colombo",Colombo,Netherlands,Pakistan,Pakistan,field,Pakistan,0,3,Faheem Ashraf,A,1,Netherlands Vs Pakistan
+1512720,2026-02-07,"Eden Gardens, Kolkata",Kolkata,West Indies,Scotland,Scotland,field,West Indies,35,0,SO Hetmyer,C,2,West Indies Vs Scotland
+1512721,2026-02-07,"Wankhede Stadium, Mumbai",Mumbai,India,United States of America,United States of America,field,India,29,0,SA Yadav,A,3,India Vs United States of America
+1512723,2026-02-08,"Wankhede Stadium, Mumbai",Mumbai,England,Nepal,England,bat,England,4,0,WG Jacks,C,5,England Vs Nepal
+1512724,2026-02-08,"R Premadasa Stadium, Colombo",Colombo,Sri Lanka,Ireland,Ireland,field,Sri Lanka,20,0,PHKD Mendis,B,6,Sri Lanka Vs Ireland
+1512725,2026-02-09,"Eden Gardens, Kolkata",Kolkata,Scotland,Italy,Italy,field,Scotland,73,0,MA Leask,C,7,Scotland Vs Italy
+1512726,2026-02-09,"Sinhalese Sports Club Ground, Colombo",Colombo,Oman,Zimbabwe,Zimbabwe,field,Zimbabwe,0,8,B Muzarabani,B,8,Oman Vs Zimbabwe
+1512727,2026-02-09,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,South Africa,Canada,Canada,field,South Africa,57,0,L Ngidi,D,9,South Africa Vs Canada
+1512728,2026-02-10,"Arun Jaitley Stadium, Delhi",Delhi,Namibia,Netherlands,Netherlands,field,Netherlands,0,7,BFW de Leede,A,10,Namibia Vs Netherlands
+1512729,2026-02-10,"MA Chidambaram Stadium, Chepauk, Chennai",Chennai,United Arab Emirates,New Zealand,United Arab Emirates,bat,New Zealand,0,10,TL Seifert,D,11,United Arab Emirates Vs New Zealand
+1512730,2026-02-10,"Sinhalese Sports Club Ground, Colombo",Colombo,Pakistan,United States of America,United States of America,field,Pakistan,32,0,Sahibzada Farhan,A,12,Pakistan Vs United States of America
+1512733,2026-02-11,"Wankhede Stadium, Mumbai",Mumbai,West Indies,England,England,field,West Indies,30,0,SE Rutherford,C,15,West Indies Vs England
+1512732,2026-02-11,"R Premadasa Stadium, Colombo",Colombo,Australia,Ireland,Australia,bat,Australia,67,0,NT Ellis,B,14,Australia Vs Ireland
+1512734,2026-02-12,Pallekele International Cricket Stadium,Kandy,Sri Lanka,Oman,Oman,field,Sri Lanka,105,0,P Rathnayake,B,16,Sri Lanka Vs Oman
+1512735,2026-02-12,"Wankhede Stadium, Mumbai",Mumbai,Nepal,Italy,Italy,field,Italy,0,10,CJPF Kalugamage,C,17,Nepal Vs Italy
+1512736,2026-02-12,"Arun Jaitley Stadium, Delhi",Delhi,India,Namibia,Namibia,field,India,93,0,HH Pandya,A,18,India Vs Namibia
+1512737,2026-02-13,"R Premadasa Stadium, Colombo",Colombo,Zimbabwe,Australia,Australia,field,Zimbabwe,23,0,B Muzarabani,B,19,Zimbabwe Vs Australia
+1512738,2026-02-13,"Arun Jaitley Stadium, Delhi",Delhi,Canada,United Arab Emirates,Canada,bat,United Arab Emirates,0,5,Junaid Siddique,D,20,Canada Vs United Arab Emirates
+1512739,2026-02-13,"MA Chidambaram Stadium, Chepauk, Chennai",Chennai,United States of America,Netherlands,Netherlands,field,United States of America,93,0,Harmeet Singh,A,21,United States of America Vs Netherlands
+1512740,2026-02-14,"Sinhalese Sports Club Ground, Colombo",Colombo,Ireland,Oman,Oman,field,Ireland,96,0,L Tucker,B,22,Ireland Vs Oman
+1512741,2026-02-14,"Eden Gardens, Kolkata",Kolkata,Scotland,England,England,field,England,0,5,T Banton,C,23,Scotland Vs England
+1512742,2026-02-14,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,New Zealand,South Africa,South Africa,field,South Africa,0,7,M Jansen,D,24,New Zealand Vs South Africa
+1512744,2026-02-15,"MA Chidambaram Stadium, Chepauk, Chennai",Chennai,United States of America,Namibia,United States of America,bat,United States of America,31,0,SP Krishnamurthi,A,26,United States of America Vs Namibia
+1512745,2026-02-15,"R Premadasa Stadium, Colombo",Colombo,India,Pakistan,Pakistan,field,India,61,0,Ishan Kishan,A,27,India Vs Pakistan
+1512743,2026-02-15,"Wankhede Stadium, Mumbai",Mumbai,Nepal,West Indies,West Indies,field,West Indies,0,9,JO Holder,C,25,Nepal Vs West Indies
+1512747,2026-02-16,"Eden Gardens, Kolkata",Kolkata,England,Italy,England,bat,England,24,0,WG Jacks,C,29,England Vs Italy
+1512748,2026-02-16,Pallekele International Cricket Stadium,Kandy,Australia,Sri Lanka,Sri Lanka,field,Sri Lanka,0,8,P Nissanka,B,30,Australia Vs Sri Lanka
+1512749,2026-02-17,"MA Chidambaram Stadium, Chepauk, Chennai",Chennai,Canada,New Zealand,Canada,bat,New Zealand,0,8,GD Phillips,D,31,Canada Vs New Zealand
+1512751,2026-02-17,"Wankhede Stadium, Mumbai",Mumbai,Scotland,Nepal,Nepal,field,Nepal,0,7,DS Airee,C,33,Scotland Vs Nepal
+1512752,2026-02-18,"Arun Jaitley Stadium, Delhi",Delhi,United Arab Emirates,South Africa,South Africa,field,South Africa,0,6,C Bosch,D,34,United Arab Emirates Vs South Africa
+1512753,2026-02-18,"Sinhalese Sports Club Ground, Colombo",Colombo,Pakistan,Namibia,Pakistan,bat,Pakistan,102,0,Sahibzada Farhan,A,35,Pakistan Vs Namibia
+1512754,2026-02-18,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,India,Netherlands,India,bat,India,17,0,S Dube,A,36,India Vs Netherlands
+1512755,2026-02-19,"Eden Gardens, Kolkata",Kolkata,West Indies,Italy,Italy,field,West Indies,42,0,SD Hope,C,37,West Indies Vs Italy
+1512756,2026-02-19,"R Premadasa Stadium, Colombo",Colombo,Sri Lanka,Zimbabwe,Sri Lanka,bat,Zimbabwe,0,6,Sikandar Raza,B,38,Sri Lanka Vs Zimbabwe
+1512758,2026-02-20,Pallekele International Cricket Stadium,Kandy,Oman,Australia,Australia,field,Australia,0,9,A Zampa,B,40,Oman Vs Australia
+1512761,2026-02-22,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,South Africa,India,South Africa,bat,South Africa,76,0,DA Miller,1,43,South Africa Vs India
+1512760,2026-02-22,Pallekele International Cricket Stadium,Kandy,England,Sri Lanka,Sri Lanka,field,England,51,0,WG Jacks,2,42,England Vs Sri Lanka
+1512762,2026-02-23,"Wankhede Stadium, Mumbai",Mumbai,West Indies,Zimbabwe,Zimbabwe,field,West Indies,107,0,SO Hetmyer,1,44,West Indies Vs Zimbabwe
+1512763,2026-02-24,Pallekele International Cricket Stadium,Kandy,Pakistan,England,Pakistan,bat,England,0,2,HC Brook,2,45,Pakistan Vs England
+1512764,2026-02-25,"R Premadasa Stadium, Colombo",Colombo,New Zealand,Sri Lanka,Sri Lanka,field,New Zealand,61,0,R Ravindra,2,46,New Zealand Vs Sri Lanka
+1512765,2026-02-26,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,West Indies,South Africa,South Africa,field,South Africa,0,9,AK Markram,1,47,West Indies Vs South Africa
+1512766,2026-02-26,"MA Chidambaram Stadium, Chepauk, Chennai",Chennai,India,Zimbabwe,Zimbabwe,field,India,72,0,HH Pandya,1,48,India Vs Zimbabwe
+1512767,2026-02-27,"R Premadasa Stadium, Colombo",Colombo,New Zealand,England,New Zealand,bat,England,0,4,WG Jacks,2,49,New Zealand Vs England
+1512768,2026-02-28,Pallekele International Cricket Stadium,Kandy,Pakistan,Sri Lanka,Sri Lanka,field,Pakistan,5,0,Sahibzada Farhan,2,50,Pakistan Vs Sri Lanka
+1512769,2026-03-01,"Arun Jaitley Stadium, Delhi",Delhi,Zimbabwe,South Africa,Zimbabwe,bat,South Africa,0,5,Sikandar Raza,1,51,Zimbabwe Vs South Africa
+1512770,2026-03-01,"Eden Gardens, Kolkata",Kolkata,West Indies,India,India,field,India,0,5,SV Samson,1,52,West Indies Vs India
+1512771,2026-03-04,"Eden Gardens, Kolkata",Kolkata,South Africa,New Zealand,New Zealand,field,New Zealand,0,9,FH Allen,Semi Final,,South Africa Vs New Zealand
+1512772,2026-03-05,"Wankhede Stadium, Mumbai",Mumbai,India,England,England,field,India,7,0,SV Samson,Semi Final,,India Vs England
+1512773,2026-03-08,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,India,New Zealand,New Zealand,field,India,96,0,JJ Bumrah,Final,,India Vs New Zealand

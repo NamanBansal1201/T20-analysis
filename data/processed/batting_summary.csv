@@ -1,0 +1,807 @@
+match_id,match,team,batter,runs,balls,fours,sixes,out_not_out,dismissal_kind,sr
+1512719,Netherlands Vs Pakistan,Netherlands,M Levitt,24,15,3,1,out,caught,160.0
+1512719,Netherlands Vs Pakistan,Netherlands,MP O'Dowd,5,7,1,0,out,caught,71.43
+1512719,Netherlands Vs Pakistan,Netherlands,BFW de Leede,30,25,4,0,out,caught,120.0
+1512719,Netherlands Vs Pakistan,Netherlands,CN Ackermann,20,14,4,0,out,bowled,142.86
+1512719,Netherlands Vs Pakistan,Netherlands,SA Edwards,37,29,3,1,out,caught,127.59
+1512719,Netherlands Vs Pakistan,Netherlands,ZB Lion-Cachet,9,8,1,0,out,caught,112.5
+1512719,Netherlands Vs Pakistan,Netherlands,LV van Beek,0,1,0,0,out,caught,0.0
+1512719,Netherlands Vs Pakistan,Netherlands,A Dutt,13,8,2,0,out,caught,162.5
+1512719,Netherlands Vs Pakistan,Netherlands,RE van der Merwe,4,9,0,0,out,caught,44.44
+1512719,Netherlands Vs Pakistan,Netherlands,K Klein,2,2,0,0,not_out,,100.0
+1512719,Netherlands Vs Pakistan,Netherlands,PA van Meekeren,0,1,0,0,out,caught,0.0
+1512719,Netherlands Vs Pakistan,Pakistan,Sahibzada Farhan,47,31,4,2,out,caught,151.61
+1512719,Netherlands Vs Pakistan,Pakistan,Saim Ayub,24,13,4,1,out,caught,184.62
+1512719,Netherlands Vs Pakistan,Pakistan,Agha Salman,12,8,3,0,out,caught,150.0
+1512719,Netherlands Vs Pakistan,Pakistan,Babar Azam,15,18,1,0,out,caught,83.33
+1512719,Netherlands Vs Pakistan,Pakistan,Usman Khan,0,2,0,0,out,bowled,0.0
+1512719,Netherlands Vs Pakistan,Pakistan,Shadab Khan,8,12,0,0,out,caught,66.67
+1512719,Netherlands Vs Pakistan,Pakistan,Mohammad Nawaz,6,13,0,0,out,caught,46.15
+1512719,Netherlands Vs Pakistan,Pakistan,Shaheen Shah Afridi,5,9,0,0,not_out,,55.56
+1512719,Netherlands Vs Pakistan,Pakistan,Faheem Ashraf,29,11,2,3,not_out,,263.64
+1512720,West Indies Vs Scotland,West Indies,BA King,35,30,4,1,out,caught,116.67
+1512720,West Indies Vs Scotland,West Indies,SD Hope,19,22,2,0,out,bowled,86.36
+1512720,West Indies Vs Scotland,West Indies,SO Hetmyer,64,36,2,6,out,caught,177.78
+1512720,West Indies Vs Scotland,West Indies,R Powell,24,14,1,2,out,caught,171.43
+1512720,West Indies Vs Scotland,West Indies,SE Rutherford,26,13,4,1,out,caught,200.0
+1512720,West Indies Vs Scotland,West Indies,MW Forde,1,2,0,0,not_out,,50.0
+1512720,West Indies Vs Scotland,West Indies,R Shepherd,6,3,0,1,not_out,,200.0
+1512720,West Indies Vs Scotland,Scotland,HG Munsey,19,15,3,0,out,caught,126.67
+1512720,West Indies Vs Scotland,Scotland,MA Jones,1,5,0,0,out,caught,20.0
+1512720,West Indies Vs Scotland,Scotland,BJ McMullen,14,12,1,1,out,bowled,116.67
+1512720,West Indies Vs Scotland,Scotland,RD Berrington,42,24,3,2,out,caught,175.0
+1512720,West Indies Vs Scotland,Scotland,TC Bruce,35,28,1,2,out,lbw,125.0
+1512720,West Indies Vs Scotland,Scotland,MH Cross,11,11,1,0,out,caught,100.0
+1512720,West Indies Vs Scotland,Scotland,MRJ Watt,15,12,2,0,out,caught,125.0
+1512720,West Indies Vs Scotland,Scotland,MA Leask,0,1,0,0,out,caught,0.0
+1512720,West Indies Vs Scotland,Scotland,O Davidson,0,1,0,0,out,bowled,0.0
+1512720,West Indies Vs Scotland,Scotland,SM Sharif,0,2,0,0,out,caught,0.0
+1512720,West Indies Vs Scotland,Scotland,BJ Currie,2,3,0,0,not_out,,66.67
+1512721,India Vs United States of America,India,Ishan Kishan,20,16,1,2,out,caught,125.0
+1512721,India Vs United States of America,India,Abhishek Sharma,0,1,0,0,out,caught,0.0
+1512721,India Vs United States of America,India,Tilak Varma,25,16,3,1,out,caught,156.25
+1512721,India Vs United States of America,India,SA Yadav,84,49,10,4,not_out,,171.43
+1512721,India Vs United States of America,India,S Dube,0,1,0,0,out,caught,0.0
+1512721,India Vs United States of America,India,RK Singh,6,14,0,0,out,caught,42.86
+1512721,India Vs United States of America,India,HH Pandya,5,6,1,0,out,caught,83.33
+1512721,India Vs United States of America,India,AR Patel,14,11,2,0,out,caught,127.27
+1512721,India Vs United States of America,India,Arshdeep Singh,4,6,1,0,out,caught,66.67
+1512721,India Vs United States of America,India,CV Varun,0,0,0,0,out,run out,0.0
+1512721,India Vs United States of America,United States of America,AGS Gous,6,9,0,1,out,caught,66.67
+1512721,India Vs United States of America,United States of America,SR Mukkamalla,2,7,0,0,out,caught,28.57
+1512721,India Vs United States of America,United States of America,MD Patel,0,2,0,0,out,caught,0.0
+1512721,India Vs United States of America,United States of America,Milind Kumar,34,34,3,1,out,stumped,100.0
+1512721,India Vs United States of America,United States of America,SP Krishnamurthi,37,31,1,2,out,caught,119.35
+1512721,India Vs United States of America,United States of America,Shubham Ranjane,37,22,2,3,out,lbw,168.18
+1512721,India Vs United States of America,United States of America,Harmeet Singh,0,1,0,0,out,caught,0.0
+1512721,India Vs United States of America,United States of America,Mohammad Mohsin,8,9,1,0,out,caught,88.89
+1512721,India Vs United States of America,United States of America,SC van Schalkwyk,2,5,0,0,not_out,,40.0
+1512723,England Vs Nepal,England,PD Salt,1,2,0,0,out,caught,50.0
+1512723,England Vs Nepal,England,JC Buttler,26,17,5,0,out,caught,152.94
+1512723,England Vs Nepal,England,JG Bethell,55,35,4,4,out,caught,157.14
+1512723,England Vs Nepal,England,T Banton,2,5,0,0,out,lbw,40.0
+1512723,England Vs Nepal,England,HC Brook,53,32,4,3,out,caught,165.62
+1512723,England Vs Nepal,England,SM Curran,2,8,0,0,out,bowled,25.0
+1512723,England Vs Nepal,England,WG Jacks,39,18,1,4,not_out,,216.67
+1512723,England Vs Nepal,England,JC Archer,1,3,0,0,out,run out,33.33
+1512723,England Vs Nepal,Nepal,K Bhurtel,29,17,4,1,out,caught and bowled,170.59
+1512723,England Vs Nepal,Nepal,Aasif Sheikh,7,9,1,0,out,caught,77.78
+1512723,England Vs Nepal,Nepal,RK Paudel,39,34,2,2,out,caught,114.71
+1512723,England Vs Nepal,Nepal,DS Airee,44,29,6,1,out,caught,151.72
+1512723,England Vs Nepal,Nepal,Aarif Sheikh,10,8,0,1,out,caught,125.0
+1512723,England Vs Nepal,Nepal,Lokesh Bam,39,20,4,2,not_out,,195.0
+1512723,England Vs Nepal,Nepal,Gulsan Jha,1,2,0,0,out,bowled,50.0
+1512723,England Vs Nepal,Nepal,Karan KC,1,1,0,0,not_out,,100.0
+1512724,Sri Lanka Vs Ireland,Sri Lanka,P Nissanka,24,23,1,1,out,caught,104.35
+1512724,Sri Lanka Vs Ireland,Sri Lanka,K Mishara,14,11,2,0,out,caught,127.27
+1512724,Sri Lanka Vs Ireland,Sri Lanka,BKG Mendis,56,43,5,0,not_out,,130.23
+1512724,Sri Lanka Vs Ireland,Sri Lanka,P Rathnayake,5,9,0,0,out,bowled,55.56
+1512724,Sri Lanka Vs Ireland,Sri Lanka,DN Wellalage,10,13,0,0,out,caught,76.92
+1512724,Sri Lanka Vs Ireland,Sri Lanka,PHKD Mendis,44,19,4,2,out,caught,231.58
+1512724,Sri Lanka Vs Ireland,Sri Lanka,MD Shanaka,0,1,0,0,out,caught,0.0
+1512724,Sri Lanka Vs Ireland,Sri Lanka,PWH de Silva,1,2,0,0,not_out,,50.0
+1512724,Sri Lanka Vs Ireland,Ireland,PR Stirling,6,13,1,0,out,bowled,46.15
+1512724,Sri Lanka Vs Ireland,Ireland,GR Adair,34,23,5,1,out,bowled,147.83
+1512724,Sri Lanka Vs Ireland,Ireland,HT Tector,40,34,1,0,out,caught,117.65
+1512724,Sri Lanka Vs Ireland,Ireland,L Tucker,21,18,2,0,out,caught,116.67
+1512724,Sri Lanka Vs Ireland,Ireland,C Campher,13,11,1,0,out,caught,118.18
+1512724,Sri Lanka Vs Ireland,Ireland,BF Calitz,4,4,0,0,out,stumped,100.0
+1512724,Sri Lanka Vs Ireland,Ireland,GJ Delany,0,1,0,0,out,caught,0.0
+1512724,Sri Lanka Vs Ireland,Ireland,GH Dockrell,9,7,1,0,out,caught,128.57
+1512724,Sri Lanka Vs Ireland,Ireland,MR Adair,10,6,1,0,out,caught,166.67
+1512724,Sri Lanka Vs Ireland,Ireland,MJ Humphreys,0,2,0,0,out,bowled,0.0
+1512725,Scotland Vs Italy,Scotland,HG Munsey,84,54,13,2,out,caught,155.56
+1512725,Scotland Vs Italy,Scotland,MA Jones,37,30,1,2,out,caught,123.33
+1512725,Scotland Vs Italy,Scotland,BJ McMullen,41,18,0,4,not_out,,227.78
+1512725,Scotland Vs Italy,Scotland,RD Berrington,15,11,2,0,out,caught,136.36
+1512725,Scotland Vs Italy,Scotland,TC Bruce,1,2,0,0,out,caught,50.0
+1512725,Scotland Vs Italy,Scotland,MA Leask,22,5,2,2,not_out,,440.0
+1512725,Scotland Vs Italy,Italy,J Mosca,0,1,0,0,out,caught,0.0
+1512725,Scotland Vs Italy,Italy,JT Smuts,22,11,2,2,out,caught,200.0
+1512725,Scotland Vs Italy,Italy,AJ Mosca,13,12,1,1,out,caught,108.33
+1512725,Scotland Vs Italy,Italy,HJ Manenti,37,25,1,3,out,caught,148.0
+1512725,Scotland Vs Italy,Italy,BAD Manenti,52,31,5,1,out,caught,167.74
+1512725,Scotland Vs Italy,Italy,G Stewart,2,6,0,0,out,caught,33.33
+1512725,Scotland Vs Italy,Italy,CJPF Kalugamage,3,6,0,0,not_out,,50.0
+1512725,Scotland Vs Italy,Italy,GP Meade,0,2,0,0,out,caught,0.0
+1512725,Scotland Vs Italy,Italy,TJ Draca,2,5,0,0,out,caught,40.0
+1512725,Scotland Vs Italy,Italy,Ali Hasan,0,2,0,0,out,caught,0.0
+1512726,Oman Vs Zimbabwe,Oman,Aamir Kaleem,5,7,1,0,out,caught,71.43
+1512726,Oman Vs Zimbabwe,Oman,Jatinder Singh,5,5,1,0,out,bowled,100.0
+1512726,Oman Vs Zimbabwe,Oman,Hammad Mirza,0,5,0,0,out,caught,0.0
+1512726,Oman Vs Zimbabwe,Oman,K Sonavale,0,6,0,0,out,caught,0.0
+1512726,Oman Vs Zimbabwe,Oman,Wasim Ali,3,8,0,0,out,bowled,37.5
+1512726,Oman Vs Zimbabwe,Oman,Sufyan Mehmood,25,39,2,0,out,caught,64.1
+1512726,Oman Vs Zimbabwe,Oman,V Shukla,28,21,4,0,out,caught,133.33
+1512726,Oman Vs Zimbabwe,Oman,J Ramanandi,1,3,0,0,out,caught,33.33
+1512726,Oman Vs Zimbabwe,Oman,Nadeem Khan,20,18,1,1,out,caught,111.11
+1512726,Oman Vs Zimbabwe,Oman,Shakeel Ahmed,4,5,0,0,out,bowled,80.0
+1512726,Oman Vs Zimbabwe,Oman,Shah Faisal,5,2,1,0,not_out,,250.0
+1512726,Oman Vs Zimbabwe,Zimbabwe,BJ Bennett,48,36,7,0,not_out,,133.33
+1512726,Oman Vs Zimbabwe,Zimbabwe,T Marumani,21,11,5,0,out,caught,190.91
+1512726,Oman Vs Zimbabwe,Zimbabwe,D Myers,0,2,0,0,out,caught,0.0
+1512726,Oman Vs Zimbabwe,Zimbabwe,BRM Taylor,31,30,3,0,out,retired hurt,103.33
+1512726,Oman Vs Zimbabwe,Zimbabwe,Sikandar Raza,5,2,1,0,not_out,,250.0
+1512727,South Africa Vs Canada,South Africa,AK Markram,59,32,10,1,out,caught,184.38
+1512727,South Africa Vs Canada,South Africa,Q de Kock,25,22,2,0,out,bowled,113.64
+1512727,South Africa Vs Canada,South Africa,RD Rickelton,33,21,3,1,out,caught,157.14
+1512727,South Africa Vs Canada,South Africa,D Brevis,6,6,1,0,out,caught,100.0
+1512727,South Africa Vs Canada,South Africa,DA Miller,39,23,1,3,not_out,,169.57
+1512727,South Africa Vs Canada,South Africa,T Stubbs,34,19,2,2,not_out,,178.95
+1512727,South Africa Vs Canada,Canada,DS Bajwa,0,1,0,0,out,caught,0.0
+1512727,South Africa Vs Canada,Canada,NS Dhaliwal,64,49,7,1,out,caught,130.61
+1512727,South Africa Vs Canada,Canada,YS Samra,12,8,3,0,out,caught,150.0
+1512727,South Africa Vs Canada,Canada,NR Kirton,4,3,1,0,out,caught,133.33
+1512727,South Africa Vs Canada,Canada,S Movva,9,11,2,0,out,bowled,81.82
+1512727,South Africa Vs Canada,Canada,H Thaker,33,29,2,2,out,caught,113.79
+1512727,South Africa Vs Canada,Canada,Saad Bin Zafar,11,12,1,0,out,caught,91.67
+1512727,South Africa Vs Canada,Canada,Jaskaran Singh,0,1,0,0,out,caught,0.0
+1512727,South Africa Vs Canada,Canada,D Heyliger,4,5,0,0,not_out,,80.0
+1512727,South Africa Vs Canada,Canada,Kaleem Sana,5,3,1,0,not_out,,166.67
+1512728,Namibia Vs Netherlands,Namibia,L Steenkamp,6,6,1,0,out,stumped,100.0
+1512728,Namibia Vs Netherlands,Namibia,JN Frylinck,30,26,3,1,out,caught,115.38
+1512728,Namibia Vs Netherlands,Namibia,JN Loftie-Eaton,42,38,1,2,out,caught,110.53
+1512728,Namibia Vs Netherlands,Namibia,MG Erasmus,18,9,2,1,out,caught,200.0
+1512728,Namibia Vs Netherlands,Namibia,JJ Smit,22,15,1,2,out,bowled,146.67
+1512728,Namibia Vs Netherlands,Namibia,ZE Green,9,10,1,0,out,caught,90.0
+1512728,Namibia Vs Netherlands,Namibia,R Trumpelmann,9,8,0,1,out,run out,112.5
+1512728,Namibia Vs Netherlands,Namibia,DO Leicher,6,5,0,0,not_out,,120.0
+1512728,Namibia Vs Netherlands,Namibia,WP Myburgh,4,4,0,0,out,run out,100.0
+1512728,Namibia Vs Netherlands,Netherlands,M Levitt,28,15,1,3,out,caught,186.67
+1512728,Namibia Vs Netherlands,Netherlands,MP O'Dowd,7,8,1,0,out,caught,87.5
+1512728,Namibia Vs Netherlands,Netherlands,BFW de Leede,72,48,5,4,not_out,,150.0
+1512728,Namibia Vs Netherlands,Netherlands,CN Ackermann,32,28,0,1,out,caught,114.29
+1512728,Namibia Vs Netherlands,Netherlands,SA Edwards,18,9,1,1,not_out,,200.0
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,A Sharma,8,6,2,0,out,caught,133.33
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,Waseem Muhammad,66,45,4,3,not_out,,146.67
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,A Sharafu,55,47,5,2,out,caught,117.02
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,H Kaushik,2,6,0,0,out,caught,33.33
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,MR Kumar,21,13,2,1,out,caught,161.54
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,Shoaib Khan,7,3,0,1,out,caught,233.33
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,Muhammad Arfan,0,1,0,0,out,caught,0.0
+1512729,United Arab Emirates Vs New Zealand,New Zealand,TL Seifert,89,42,12,3,not_out,,211.9
+1512729,United Arab Emirates Vs New Zealand,New Zealand,FH Allen,84,50,5,5,not_out,,168.0
+1512730,Pakistan Vs United States of America,Pakistan,Saim Ayub,19,17,1,2,out,caught,111.76
+1512730,Pakistan Vs United States of America,Pakistan,Sahibzada Farhan,73,41,6,5,out,caught,178.05
+1512730,Pakistan Vs United States of America,Pakistan,Agha Salman,1,3,0,0,out,caught,33.33
+1512730,Pakistan Vs United States of America,Pakistan,Babar Azam,46,32,4,1,out,caught,143.75
+1512730,Pakistan Vs United States of America,Pakistan,Mohammad Nawaz,5,10,0,0,out,caught,50.0
+1512730,Pakistan Vs United States of America,Pakistan,Shadab Khan,30,12,4,1,out,caught,250.0
+1512730,Pakistan Vs United States of America,Pakistan,Faheem Ashraf,1,2,0,0,out,caught,50.0
+1512730,Pakistan Vs United States of America,Pakistan,Shaheen Shah Afridi,9,4,0,1,not_out,,225.0
+1512730,Pakistan Vs United States of America,Pakistan,Usman Khan,0,1,0,0,out,run out,0.0
+1512730,Pakistan Vs United States of America,Pakistan,Abrar Ahmed,0,0,0,0,out,run out,0.0
+1512730,Pakistan Vs United States of America,United States of America,AGS Gous,13,13,2,0,out,caught,100.0
+1512730,Pakistan Vs United States of America,United States of America,Shayan Jahangir,49,34,5,2,out,caught,144.12
+1512730,Pakistan Vs United States of America,United States of America,MD Patel,3,10,0,0,out,caught and bowled,30.0
+1512730,Pakistan Vs United States of America,United States of America,Milind Kumar,29,22,2,1,out,caught,131.82
+1512730,Pakistan Vs United States of America,United States of America,Shubham Ranjane,51,30,3,3,out,lbw,170.0
+1512730,Pakistan Vs United States of America,United States of America,SP Krishnamurthi,0,2,0,0,out,bowled,0.0
+1512730,Pakistan Vs United States of America,United States of America,Harmeet Singh,6,5,1,0,out,caught,120.0
+1512730,Pakistan Vs United States of America,United States of America,Mohammad Mohsin,0,1,0,0,out,bowled,0.0
+1512730,Pakistan Vs United States of America,United States of America,SC van Schalkwyk,1,2,0,0,not_out,,50.0
+1512730,Pakistan Vs United States of America,United States of America,Ehsan Adil,1,2,0,0,not_out,,50.0
+1512732,Australia Vs Ireland,Australia,TM Head,6,7,1,0,out,run out,85.71
+1512732,Australia Vs Ireland,Australia,JP Inglis,37,17,6,1,out,caught,217.65
+1512732,Australia Vs Ireland,Australia,C Green,21,11,1,2,out,caught,190.91
+1512732,Australia Vs Ireland,Australia,MT Renshaw,37,33,2,0,out,bowled,112.12
+1512732,Australia Vs Ireland,Australia,GJ Maxwell,9,9,1,0,out,caught,100.0
+1512732,Australia Vs Ireland,Australia,MP Stoinis,45,29,2,1,out,caught,155.17
+1512732,Australia Vs Ireland,Australia,C Connolly,11,8,0,1,not_out,,137.5
+1512732,Australia Vs Ireland,Australia,XC Bartlett,11,6,2,0,not_out,,183.33
+1512732,Australia Vs Ireland,Ireland,PR Stirling,1,1,0,0,out,retired hurt,100.0
+1512732,Australia Vs Ireland,Ireland,GR Adair,12,9,1,1,out,bowled,133.33
+1512732,Australia Vs Ireland,Ireland,HT Tector,0,3,0,0,out,caught,0.0
+1512732,Australia Vs Ireland,Ireland,C Campher,4,2,1,0,out,caught,200.0
+1512732,Australia Vs Ireland,Ireland,BF Calitz,2,4,0,0,out,bowled,50.0
+1512732,Australia Vs Ireland,Ireland,L Tucker,24,27,1,1,out,caught,88.89
+1512732,Australia Vs Ireland,Ireland,GJ Delany,11,12,1,1,out,caught,91.67
+1512732,Australia Vs Ireland,Ireland,GH Dockrell,41,29,3,2,out,stumped,141.38
+1512732,Australia Vs Ireland,Ireland,MR Adair,12,6,2,0,out,caught,200.0
+1512732,Australia Vs Ireland,Ireland,BJ McCarthy,2,4,0,0,out,caught,50.0
+1512732,Australia Vs Ireland,Ireland,MJ Humphreys,3,4,0,0,not_out,,75.0
+1512733,West Indies Vs England,West Indies,BA King,1,3,0,0,out,caught,33.33
+1512733,West Indies Vs England,West Indies,SD Hope,0,3,0,0,out,caught,0.0
+1512733,West Indies Vs England,West Indies,SO Hetmyer,23,12,2,2,out,caught,191.67
+1512733,West Indies Vs England,West Indies,RL Chase,34,29,6,0,out,lbw,117.24
+1512733,West Indies Vs England,West Indies,SE Rutherford,76,42,2,7,not_out,,180.95
+1512733,West Indies Vs England,West Indies,R Powell,14,13,2,0,out,caught,107.69
+1512733,West Indies Vs England,West Indies,JO Holder,33,17,1,4,out,caught,194.12
+1512733,West Indies Vs England,West Indies,R Shepherd,1,1,0,0,not_out,,100.0
+1512733,West Indies Vs England,England,PD Salt,30,14,4,2,out,caught,214.29
+1512733,West Indies Vs England,England,JC Buttler,21,14,2,1,out,caught,150.0
+1512733,West Indies Vs England,England,JG Bethell,33,23,4,1,out,bowled,143.48
+1512733,West Indies Vs England,England,T Banton,2,4,0,0,out,caught,50.0
+1512733,West Indies Vs England,England,HC Brook,17,14,1,0,out,caught and bowled,121.43
+1512733,West Indies Vs England,England,SM Curran,43,30,3,2,not_out,,143.33
+1512733,West Indies Vs England,England,WG Jacks,2,3,0,0,out,lbw,66.67
+1512733,West Indies Vs England,England,J Overton,5,6,0,0,out,caught,83.33
+1512733,West Indies Vs England,England,JC Archer,6,4,1,0,out,run out,150.0
+1512733,West Indies Vs England,England,LA Dawson,1,1,0,0,out,run out,100.0
+1512733,West Indies Vs England,England,AU Rashid,0,1,0,0,out,caught,0.0
+1512734,Sri Lanka Vs Oman,Sri Lanka,P Nissanka,13,11,2,0,out,lbw,118.18
+1512734,Sri Lanka Vs Oman,Sri Lanka,K Mishara,8,7,2,0,out,bowled,114.29
+1512734,Sri Lanka Vs Oman,Sri Lanka,BKG Mendis,61,45,7,0,out,run out,135.56
+1512734,Sri Lanka Vs Oman,Sri Lanka,P Rathnayake,60,28,8,1,out,bowled,214.29
+1512734,Sri Lanka Vs Oman,Sri Lanka,MD Shanaka,50,20,2,5,out,caught,250.0
+1512734,Sri Lanka Vs Oman,Sri Lanka,PHKD Mendis,19,7,1,2,not_out,,271.43
+1512734,Sri Lanka Vs Oman,Sri Lanka,DN Wellalage,6,4,1,0,not_out,,150.0
+1512734,Sri Lanka Vs Oman,Oman,Aamir Kaleem,6,5,1,0,out,lbw,120.0
+1512734,Sri Lanka Vs Oman,Oman,Jatinder Singh,1,2,0,0,out,bowled,50.0
+1512734,Sri Lanka Vs Oman,Oman,Mohammad Nadeem,53,56,3,1,not_out,,94.64
+1512734,Sri Lanka Vs Oman,Oman,Hammad Mirza,9,12,1,0,out,caught,75.0
+1512734,Sri Lanka Vs Oman,Oman,Wasim Ali,27,20,0,3,out,caught,135.0
+1512734,Sri Lanka Vs Oman,Oman,V Shukla,1,1,0,0,out,run out,100.0
+1512734,Sri Lanka Vs Oman,Oman,J Ramanandi,0,1,0,0,out,stumped,0.0
+1512734,Sri Lanka Vs Oman,Oman,Nadeem Khan,2,3,0,0,out,caught,66.67
+1512734,Sri Lanka Vs Oman,Oman,Sufyan Mehmood,1,1,0,0,out,run out,100.0
+1512734,Sri Lanka Vs Oman,Oman,Shah Faisal,1,8,0,0,out,caught,12.5
+1512734,Sri Lanka Vs Oman,Oman,Jay Odedra,4,12,0,0,not_out,,33.33
+1512735,Nepal Vs Italy,Nepal,K Bhurtel,5,10,1,0,out,caught,50.0
+1512735,Nepal Vs Italy,Nepal,Aasif Sheikh,20,20,2,0,out,stumped,100.0
+1512735,Nepal Vs Italy,Nepal,RK Paudel,23,14,0,2,out,caught,164.29
+1512735,Nepal Vs Italy,Nepal,Aarif Sheikh,27,24,3,0,out,caught,112.5
+1512735,Nepal Vs Italy,Nepal,DS Airee,17,18,0,0,out,bowled,94.44
+1512735,Nepal Vs Italy,Nepal,Lokesh Bam,3,5,0,0,out,caught,60.0
+1512735,Nepal Vs Italy,Nepal,Gulsan Jha,3,4,0,0,out,caught,75.0
+1512735,Nepal Vs Italy,Nepal,Karan KC,18,11,1,1,not_out,,163.64
+1512735,Nepal Vs Italy,Nepal,NK Yadav,0,2,0,0,out,run out,0.0
+1512735,Nepal Vs Italy,Nepal,S Lamichhane,5,7,0,0,out,caught,71.43
+1512735,Nepal Vs Italy,Nepal,LN Rajbanshi,0,2,0,0,out,run out,0.0
+1512735,Nepal Vs Italy,Italy,J Mosca,60,44,5,3,not_out,,136.36
+1512735,Nepal Vs Italy,Italy,AJ Mosca,62,32,3,6,not_out,,193.75
+1512736,India Vs Namibia,India,Ishan Kishan,61,24,6,5,out,caught,254.17
+1512736,India Vs Namibia,India,SV Samson,22,8,1,3,out,caught,275.0
+1512736,India Vs Namibia,India,Tilak Varma,25,21,3,0,out,caught,119.05
+1512736,India Vs Namibia,India,SA Yadav,12,13,0,1,out,stumped,92.31
+1512736,India Vs Namibia,India,HH Pandya,52,28,4,4,out,caught,185.71
+1512736,India Vs Namibia,India,S Dube,23,16,1,1,out,run out,143.75
+1512736,India Vs Namibia,India,RK Singh,1,6,0,0,out,caught,16.67
+1512736,India Vs Namibia,India,AR Patel,0,1,0,0,out,bowled,0.0
+1512736,India Vs Namibia,India,Arshdeep Singh,2,2,0,0,out,run out,100.0
+1512736,India Vs Namibia,India,CV Varun,1,1,0,0,not_out,,100.0
+1512736,India Vs Namibia,Namibia,L Steenkamp,29,20,3,1,out,bowled,145.0
+1512736,India Vs Namibia,Namibia,JN Frylinck,22,15,3,1,out,caught,146.67
+1512736,India Vs Namibia,Namibia,JN Loftie-Eaton,13,13,1,0,out,caught,100.0
+1512736,India Vs Namibia,Namibia,MG Erasmus,18,11,0,2,out,caught,163.64
+1512736,India Vs Namibia,Namibia,JJ Smit,0,2,0,0,out,bowled,0.0
+1512736,India Vs Namibia,Namibia,ZE Green,11,19,0,0,out,hit wicket,57.89
+1512736,India Vs Namibia,Namibia,MB Kruger,5,10,1,0,out,caught,50.0
+1512736,India Vs Namibia,Namibia,R Trumpelmann,6,16,0,0,out,bowled,37.5
+1512736,India Vs Namibia,Namibia,BM Scholtz,4,4,1,0,out,caught,100.0
+1512736,India Vs Namibia,Namibia,B Shikongo,0,1,0,0,out,lbw,0.0
+1512736,India Vs Namibia,Namibia,M Heingo,0,2,0,0,not_out,,0.0
+1512737,Zimbabwe Vs Australia,Zimbabwe,BJ Bennett,64,56,7,0,not_out,,114.29
+1512737,Zimbabwe Vs Australia,Zimbabwe,T Marumani,35,21,7,0,out,caught,166.67
+1512737,Zimbabwe Vs Australia,Zimbabwe,RP Burl,35,30,4,0,out,caught,116.67
+1512737,Zimbabwe Vs Australia,Zimbabwe,Sikandar Raza,25,13,2,1,not_out,,192.31
+1512737,Zimbabwe Vs Australia,Australia,JP Inglis,8,4,0,1,out,caught,200.0
+1512737,Zimbabwe Vs Australia,Australia,TM Head,17,15,3,0,out,bowled,113.33
+1512737,Zimbabwe Vs Australia,Australia,C Green,0,2,0,0,out,caught,0.0
+1512737,Zimbabwe Vs Australia,Australia,TH David,0,2,0,0,out,caught,0.0
+1512737,Zimbabwe Vs Australia,Australia,GJ Maxwell,31,32,1,1,out,bowled,96.88
+1512737,Zimbabwe Vs Australia,Australia,MT Renshaw,65,44,5,1,out,caught,147.73
+1512737,Zimbabwe Vs Australia,Australia,MP Stoinis,6,4,1,0,out,caught,150.0
+1512737,Zimbabwe Vs Australia,Australia,BJ Dwarshuis,6,7,0,0,out,caught,85.71
+1512737,Zimbabwe Vs Australia,Australia,NT Ellis,7,4,1,0,not_out,,175.0
+1512737,Zimbabwe Vs Australia,Australia,A Zampa,2,2,0,0,out,bowled,100.0
+1512737,Zimbabwe Vs Australia,Australia,MP Kuhnemann,0,1,0,0,out,run out,0.0
+1512738,Canada Vs United Arab Emirates,Canada,YS Samra,5,5,0,0,out,caught,100.0
+1512738,Canada Vs United Arab Emirates,Canada,DS Bajwa,11,11,2,0,out,caught,100.0
+1512738,Canada Vs United Arab Emirates,Canada,NS Dhaliwal,34,28,4,0,out,run out,121.43
+1512738,Canada Vs United Arab Emirates,Canada,NR Kirton,4,6,0,0,out,caught,66.67
+1512738,Canada Vs United Arab Emirates,Canada,H Thaker,50,41,2,3,out,caught,121.95
+1512738,Canada Vs United Arab Emirates,Canada,S Movva,21,21,2,0,out,caught,100.0
+1512738,Canada Vs United Arab Emirates,Canada,Jaskaran Singh,4,4,0,0,not_out,,100.0
+1512738,Canada Vs United Arab Emirates,Canada,Saad Bin Zafar,5,3,1,0,out,caught,166.67
+1512738,Canada Vs United Arab Emirates,Canada,D Heyliger,6,1,0,1,not_out,,600.0
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,A Sharma,74,53,6,3,not_out,,139.62
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,Waseem Muhammad,4,8,0,0,out,caught,50.0
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,A Sharafu,5,13,0,0,out,caught,38.46
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,MR Kumar,4,6,0,0,out,caught,66.67
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,H Kaushik,5,9,1,0,out,caught,55.56
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,Shoaib Khan,51,29,4,4,out,caught,175.86
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,Muhammad Arfan,1,1,0,0,not_out,,100.0
+1512739,United States of America Vs Netherlands,United States of America,MD Patel,36,22,3,1,out,caught,163.64
+1512739,United States of America Vs Netherlands,United States of America,Shayan Jahangir,20,14,1,2,out,bowled,142.86
+1512739,United States of America Vs Netherlands,United States of America,SR Mukkamalla,79,51,5,4,out,caught,154.9
+1512739,United States of America Vs Netherlands,United States of America,SP Krishnamurthi,1,2,0,0,out,bowled,50.0
+1512739,United States of America Vs Netherlands,United States of America,Shubham Ranjane,48,24,3,2,not_out,,200.0
+1512739,United States of America Vs Netherlands,United States of America,Milind Kumar,3,4,0,0,out,caught,75.0
+1512739,United States of America Vs Netherlands,United States of America,Harmeet Singh,1,2,0,0,out,caught,50.0
+1512739,United States of America Vs Netherlands,United States of America,Mohammad Mohsin,1,1,0,0,not_out,,100.0
+1512739,United States of America Vs Netherlands,Netherlands,M Levitt,3,7,0,0,out,bowled,42.86
+1512739,United States of America Vs Netherlands,Netherlands,BFW de Leede,23,17,1,1,out,caught,135.29
+1512739,United States of America Vs Netherlands,Netherlands,MP O'Dowd,13,11,1,0,out,caught,118.18
+1512739,United States of America Vs Netherlands,Netherlands,CN Ackermann,0,1,0,0,out,caught,0.0
+1512739,United States of America Vs Netherlands,Netherlands,SA Edwards,20,14,2,0,out,bowled,142.86
+1512739,United States of America Vs Netherlands,Netherlands,ZB Lion-Cachet,6,5,1,0,out,bowled,120.0
+1512739,United States of America Vs Netherlands,Netherlands,RE van der Merwe,10,11,0,0,out,lbw,90.91
+1512739,United States of America Vs Netherlands,Netherlands,LV van Beek,2,5,0,0,out,bowled,40.0
+1512739,United States of America Vs Netherlands,Netherlands,A Dutt,9,7,0,1,out,bowled,128.57
+1512739,United States of America Vs Netherlands,Netherlands,K Klein,6,11,0,0,not_out,,54.55
+1512739,United States of America Vs Netherlands,Netherlands,FJ Klaassen,3,6,0,0,out,caught,50.0
+1512740,Ireland Vs Oman,Ireland,TH Tector,5,4,1,0,out,bowled,125.0
+1512740,Ireland Vs Oman,Ireland,GR Adair,14,7,3,0,out,caught,200.0
+1512740,Ireland Vs Oman,Ireland,HT Tector,14,13,2,0,out,bowled,107.69
+1512740,Ireland Vs Oman,Ireland,L Tucker,94,51,10,4,not_out,,184.31
+1512740,Ireland Vs Oman,Ireland,C Campher,12,7,2,0,out,lbw,171.43
+1512740,Ireland Vs Oman,Ireland,GJ Delany,56,30,3,4,out,caught,186.67
+1512740,Ireland Vs Oman,Ireland,GH Dockrell,35,9,0,5,not_out,,388.89
+1512740,Ireland Vs Oman,Oman,Aamir Kaleem,50,29,5,2,out,caught,172.41
+1512740,Ireland Vs Oman,Oman,Jatinder Singh,7,5,1,0,out,lbw,140.0
+1512740,Ireland Vs Oman,Oman,AR Odedara,1,2,0,0,out,run out,50.0
+1512740,Ireland Vs Oman,Oman,Hammad Mirza,46,37,6,1,out,run out,124.32
+1512740,Ireland Vs Oman,Oman,V Shukla,0,2,0,0,out,caught,0.0
+1512740,Ireland Vs Oman,Oman,Mohammad Nadeem,1,3,0,0,out,caught,33.33
+1512740,Ireland Vs Oman,Oman,J Ramanandi,3,6,0,0,out,caught,50.0
+1512740,Ireland Vs Oman,Oman,Nadeem Khan,0,2,0,0,out,bowled,0.0
+1512740,Ireland Vs Oman,Oman,Sufyan Mehmood,10,11,1,0,out,caught,90.91
+1512740,Ireland Vs Oman,Oman,Shakeel Ahmed,4,5,1,0,out,caught and bowled,80.0
+1512740,Ireland Vs Oman,Oman,Shah Faisal,9,6,1,0,not_out,,150.0
+1512741,Scotland Vs England,Scotland,HG Munsey,4,6,1,0,out,caught,66.67
+1512741,Scotland Vs England,Scotland,MA Jones,33,20,5,1,out,caught,165.0
+1512741,Scotland Vs England,Scotland,BJ McMullen,0,2,0,0,out,caught,0.0
+1512741,Scotland Vs England,Scotland,RD Berrington,49,32,5,2,out,lbw,153.12
+1512741,Scotland Vs England,Scotland,TC Bruce,24,18,1,1,out,caught,133.33
+1512741,Scotland Vs England,Scotland,MA Leask,1,4,0,0,out,caught,25.0
+1512741,Scotland Vs England,Scotland,MH Cross,8,9,1,0,out,caught,88.89
+1512741,Scotland Vs England,Scotland,MRJ Watt,2,4,0,0,out,bowled,50.0
+1512741,Scotland Vs England,Scotland,O Davidson,20,15,2,1,not_out,,133.33
+1512741,Scotland Vs England,Scotland,BTJ Wheal,2,3,0,0,out,caught,66.67
+1512741,Scotland Vs England,Scotland,BJ Currie,2,5,0,0,out,run out,40.0
+1512741,Scotland Vs England,England,PD Salt,2,3,0,0,out,caught,66.67
+1512741,Scotland Vs England,England,JG Bethell,32,28,2,1,out,caught,114.29
+1512741,Scotland Vs England,England,JC Buttler,3,4,0,0,out,caught,75.0
+1512741,Scotland Vs England,England,T Banton,63,41,4,3,not_out,,153.66
+1512741,Scotland Vs England,England,HC Brook,4,4,0,0,out,caught,100.0
+1512741,Scotland Vs England,England,SM Curran,28,20,1,2,out,caught,140.0
+1512741,Scotland Vs England,England,WG Jacks,16,10,1,1,not_out,,160.0
+1512742,New Zealand Vs South Africa,New Zealand,TL Seifert,13,9,1,1,out,caught,144.44
+1512742,New Zealand Vs South Africa,New Zealand,FH Allen,31,17,4,2,out,caught,182.35
+1512742,New Zealand Vs South Africa,New Zealand,R Ravindra,13,8,1,1,out,caught,162.5
+1512742,New Zealand Vs South Africa,New Zealand,GD Phillips,1,3,0,0,out,bowled,33.33
+1512742,New Zealand Vs South Africa,New Zealand,MS Chapman,48,26,6,2,out,caught,184.62
+1512742,New Zealand Vs South Africa,New Zealand,DJ Mitchell,32,24,2,1,out,caught,133.33
+1512742,New Zealand Vs South Africa,New Zealand,MJ Santner,4,10,0,0,out,caught,40.0
+1512742,New Zealand Vs South Africa,New Zealand,JDS Neesham,23,15,3,0,not_out,,153.33
+1512742,New Zealand Vs South Africa,New Zealand,MJ Henry,9,8,1,0,not_out,,112.5
+1512742,New Zealand Vs South Africa,South Africa,AK Markram,86,44,8,4,not_out,,195.45
+1512742,New Zealand Vs South Africa,South Africa,Q de Kock,20,14,3,1,out,bowled,142.86
+1512742,New Zealand Vs South Africa,South Africa,RD Rickelton,21,11,2,1,out,caught,190.91
+1512742,New Zealand Vs South Africa,South Africa,D Brevis,21,17,1,1,out,caught,123.53
+1512742,New Zealand Vs South Africa,South Africa,DA Miller,24,17,1,1,not_out,,141.18
+1512743,Nepal Vs West Indies,Nepal,K Bhurtel,1,3,0,0,out,bowled,33.33
+1512743,Nepal Vs West Indies,Nepal,Aasif Sheikh,11,10,2,0,out,caught,110.0
+1512743,Nepal Vs West Indies,Nepal,RK Paudel,5,7,1,0,out,lbw,71.43
+1512743,Nepal Vs West Indies,Nepal,DS Airee,58,47,3,3,out,caught,123.4
+1512743,Nepal Vs West Indies,Nepal,Aarif Sheikh,2,8,0,0,out,caught,25.0
+1512743,Nepal Vs West Indies,Nepal,Lokesh Bam,13,15,2,0,out,caught,86.67
+1512743,Nepal Vs West Indies,Nepal,Gulsan Jha,11,14,0,1,out,bowled,78.57
+1512743,Nepal Vs West Indies,Nepal,Sompal Kami,26,15,4,0,not_out,,173.33
+1512743,Nepal Vs West Indies,Nepal,Karan KC,1,2,0,0,out,caught,50.0
+1512743,Nepal Vs West Indies,West Indies,BA King,22,17,4,0,out,caught,129.41
+1512743,Nepal Vs West Indies,West Indies,SD Hope,61,44,5,3,not_out,,138.64
+1512743,Nepal Vs West Indies,West Indies,SO Hetmyer,46,32,4,2,not_out,,143.75
+1512744,United States of America Vs Namibia,United States of America,MD Patel,52,30,3,3,out,caught,173.33
+1512744,United States of America Vs Namibia,United States of America,Shayan Jahangir,22,18,2,1,out,caught,122.22
+1512744,United States of America Vs Namibia,United States of America,SR Mukkamalla,17,18,2,0,out,caught,94.44
+1512744,United States of America Vs Namibia,United States of America,SP Krishnamurthi,68,33,4,6,not_out,,206.06
+1512744,United States of America Vs Namibia,United States of America,Milind Kumar,28,20,1,1,out,caught,140.0
+1512744,United States of America Vs Namibia,United States of America,Shubham Ranjane,5,2,1,0,not_out,,250.0
+1512744,United States of America Vs Namibia,Namibia,L Steenkamp,58,39,5,3,out,caught,148.72
+1512744,United States of America Vs Namibia,Namibia,JN Frylinck,19,15,1,1,out,caught and bowled,126.67
+1512744,United States of America Vs Namibia,Namibia,JN Loftie-Eaton,28,17,4,0,out,caught,164.71
+1512744,United States of America Vs Namibia,Namibia,MG Erasmus,6,10,0,0,out,caught,60.0
+1512744,United States of America Vs Namibia,Namibia,JJ Smit,31,23,1,1,out,caught,134.78
+1512744,United States of America Vs Namibia,Namibia,ZE Green,18,13,2,0,out,retired out,138.46
+1512744,United States of America Vs Namibia,Namibia,R Trumpelmann,3,2,0,0,not_out,,150.0
+1512744,United States of America Vs Namibia,Namibia,DO Leicher,0,1,0,0,not_out,,0.0
+1512745,India Vs Pakistan,India,Ishan Kishan,77,40,10,3,out,bowled,192.5
+1512745,India Vs Pakistan,India,Abhishek Sharma,0,4,0,0,out,caught,0.0
+1512745,India Vs Pakistan,India,Tilak Varma,25,24,2,1,out,lbw,104.17
+1512745,India Vs Pakistan,India,SA Yadav,32,29,3,0,out,caught,110.34
+1512745,India Vs Pakistan,India,HH Pandya,0,1,0,0,out,caught,0.0
+1512745,India Vs Pakistan,India,S Dube,27,17,3,1,out,run out,158.82
+1512745,India Vs Pakistan,India,RK Singh,11,4,1,1,not_out,,275.0
+1512745,India Vs Pakistan,India,AR Patel,0,1,0,0,out,caught,0.0
+1512745,India Vs Pakistan,Pakistan,Sahibzada Farhan,0,4,0,0,out,caught,0.0
+1512745,India Vs Pakistan,Pakistan,Agha Salman,4,4,1,0,out,caught,100.0
+1512745,India Vs Pakistan,Pakistan,Saim Ayub,6,2,0,1,out,lbw,300.0
+1512745,India Vs Pakistan,Pakistan,Babar Azam,5,7,0,0,out,bowled,71.43
+1512745,India Vs Pakistan,Pakistan,Usman Khan,44,34,6,1,out,stumped,129.41
+1512745,India Vs Pakistan,Pakistan,Shadab Khan,14,15,1,0,out,caught,93.33
+1512745,India Vs Pakistan,Pakistan,Mohammad Nawaz,4,5,1,0,out,caught,80.0
+1512745,India Vs Pakistan,Pakistan,Faheem Ashraf,10,14,1,0,out,caught,71.43
+1512745,India Vs Pakistan,Pakistan,Shaheen Shah Afridi,23,19,2,1,not_out,,121.05
+1512745,India Vs Pakistan,Pakistan,Abrar Ahmed,0,1,0,0,out,lbw,0.0
+1512745,India Vs Pakistan,Pakistan,Usman Tariq,0,3,0,0,out,bowled,0.0
+1512747,England Vs Italy,England,PD Salt,28,15,2,2,out,caught,186.67
+1512747,England Vs Italy,England,JC Buttler,3,4,0,0,out,caught,75.0
+1512747,England Vs Italy,England,JG Bethell,23,20,2,1,out,caught,115.0
+1512747,England Vs Italy,England,T Banton,30,21,3,1,out,caught,142.86
+1512747,England Vs Italy,England,HC Brook,14,9,1,1,out,caught,155.56
+1512747,England Vs Italy,England,SM Curran,25,19,0,2,out,caught,131.58
+1512747,England Vs Italy,England,WG Jacks,53,22,3,4,not_out,,240.91
+1512747,England Vs Italy,England,J Overton,15,9,1,1,out,caught,166.67
+1512747,England Vs Italy,England,JC Archer,1,1,0,0,not_out,,100.0
+1512747,England Vs Italy,Italy,J Mosca,43,34,7,0,out,caught,126.47
+1512747,England Vs Italy,Italy,AJ Mosca,0,1,0,0,out,caught,0.0
+1512747,England Vs Italy,Italy,JT Smuts,0,4,0,0,out,caught,0.0
+1512747,England Vs Italy,Italy,HJ Manenti,12,11,1,1,out,caught,109.09
+1512747,England Vs Italy,Italy,BAD Manenti,60,25,4,6,out,caught,240.0
+1512747,England Vs Italy,Italy,G Stewart,45,23,2,5,out,caught,195.65
+1512747,England Vs Italy,Italy,M Campopiano,2,6,0,0,out,caught,33.33
+1512747,England Vs Italy,Italy,GP Meade,0,1,0,0,out,caught,0.0
+1512747,England Vs Italy,Italy,Jaspreet Singh,12,10,0,1,out,caught,120.0
+1512747,England Vs Italy,Italy,CJPF Kalugamage,0,1,0,0,not_out,,0.0
+1512747,England Vs Italy,Italy,Ali Hasan,0,4,0,0,out,bowled,0.0
+1512748,Australia Vs Sri Lanka,Australia,MR Marsh,54,27,8,2,out,lbw,200.0
+1512748,Australia Vs Sri Lanka,Australia,TM Head,56,29,7,3,out,caught,193.1
+1512748,Australia Vs Sri Lanka,Australia,C Green,3,7,0,0,out,stumped,42.86
+1512748,Australia Vs Sri Lanka,Australia,TH David,6,5,1,0,out,caught,120.0
+1512748,Australia Vs Sri Lanka,Australia,JP Inglis,27,22,3,0,out,caught,122.73
+1512748,Australia Vs Sri Lanka,Australia,GJ Maxwell,22,15,1,1,out,caught,146.67
+1512748,Australia Vs Sri Lanka,Australia,MP Stoinis,4,6,0,0,out,caught,66.67
+1512748,Australia Vs Sri Lanka,Australia,C Connolly,3,4,0,0,out,caught,75.0
+1512748,Australia Vs Sri Lanka,Australia,XC Bartlett,0,3,0,0,out,run out,0.0
+1512748,Australia Vs Sri Lanka,Australia,NT Ellis,0,2,0,0,not_out,,0.0
+1512748,Australia Vs Sri Lanka,Australia,A Zampa,1,1,0,0,out,run out,100.0
+1512748,Australia Vs Sri Lanka,Sri Lanka,P Nissanka,100,52,10,5,not_out,,192.31
+1512748,Australia Vs Sri Lanka,Sri Lanka,MDKJ Perera,1,3,0,0,out,caught,33.33
+1512748,Australia Vs Sri Lanka,Sri Lanka,BKG Mendis,51,38,6,1,out,caught,134.21
+1512748,Australia Vs Sri Lanka,Sri Lanka,P Rathnayake,28,15,6,0,not_out,,186.67
+1512749,Canada Vs New Zealand,Canada,YS Samra,110,65,11,6,out,caught,169.23
+1512749,Canada Vs New Zealand,Canada,DS Bajwa,36,39,4,0,out,caught,92.31
+1512749,Canada Vs New Zealand,Canada,NS Dhaliwal,10,7,0,1,out,caught,142.86
+1512749,Canada Vs New Zealand,Canada,NR Kirton,2,3,0,0,out,lbw,66.67
+1512749,Canada Vs New Zealand,Canada,H Thaker,3,3,0,0,not_out,,100.0
+1512749,Canada Vs New Zealand,Canada,D Heyliger,8,3,0,1,not_out,,266.67
+1512749,Canada Vs New Zealand,New Zealand,TL Seifert,6,10,1,0,out,caught,60.0
+1512749,Canada Vs New Zealand,New Zealand,FH Allen,21,8,2,1,out,caught,262.5
+1512749,Canada Vs New Zealand,New Zealand,R Ravindra,59,39,4,3,not_out,,151.28
+1512749,Canada Vs New Zealand,New Zealand,GD Phillips,76,36,4,6,not_out,,211.11
+1512751,Scotland Vs Nepal,Scotland,HG Munsey,27,29,4,0,out,caught,93.1
+1512751,Scotland Vs Nepal,Scotland,MA Jones,71,45,8,3,out,bowled,157.78
+1512751,Scotland Vs Nepal,Scotland,BJ McMullen,25,19,1,1,out,caught and bowled,131.58
+1512751,Scotland Vs Nepal,Scotland,RD Berrington,10,6,0,1,out,caught,166.67
+1512751,Scotland Vs Nepal,Scotland,TC Bruce,5,6,0,0,out,bowled,83.33
+1512751,Scotland Vs Nepal,Scotland,MH Cross,4,2,1,0,out,bowled,200.0
+1512751,Scotland Vs Nepal,Scotland,MA Leask,4,8,0,0,out,caught,50.0
+1512751,Scotland Vs Nepal,Scotland,MRJ Watt,10,4,0,1,not_out,,250.0
+1512751,Scotland Vs Nepal,Scotland,O Davidson,1,1,0,0,not_out,,100.0
+1512751,Scotland Vs Nepal,Nepal,K Bhurtel,43,35,1,4,out,caught,122.86
+1512751,Scotland Vs Nepal,Nepal,Aasif Sheikh,33,27,0,2,out,caught,122.22
+1512751,Scotland Vs Nepal,Nepal,RK Paudel,16,14,1,0,out,caught,114.29
+1512751,Scotland Vs Nepal,Nepal,DS Airee,50,23,4,3,not_out,,217.39
+1512751,Scotland Vs Nepal,Nepal,Gulsan Jha,24,17,1,2,not_out,,141.18
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,A Sharma,13,17,1,1,out,caught,76.47
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Waseem Muhammad,22,12,4,0,out,lbw,183.33
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,A Sharafu,45,38,5,1,out,caught,118.42
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Shoaib Khan,6,11,0,0,out,caught,54.55
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Syed Haider,6,15,0,0,out,caught,40.0
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Muhammad Arfan,11,18,0,0,out,caught,61.11
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,D Parashar,5,7,0,0,not_out,,71.43
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Muhammad Farooq,1,2,0,0,not_out,,50.0
+1512752,United Arab Emirates Vs South Africa,South Africa,AK Markram,28,11,5,1,out,bowled,254.55
+1512752,United Arab Emirates Vs South Africa,South Africa,Q de Kock,14,16,3,0,out,caught,87.5
+1512752,United Arab Emirates Vs South Africa,South Africa,RD Rickelton,30,16,3,2,out,caught,187.5
+1512752,United Arab Emirates Vs South Africa,South Africa,D Brevis,36,25,1,3,out,caught,144.0
+1512752,United Arab Emirates Vs South Africa,South Africa,T Stubbs,6,7,0,0,not_out,,85.71
+1512752,United Arab Emirates Vs South Africa,South Africa,JF Smith,3,5,0,0,not_out,,60.0
+1512753,Pakistan Vs Namibia,Pakistan,Sahibzada Farhan,100,58,11,4,not_out,,172.41
+1512753,Pakistan Vs Namibia,Pakistan,Saim Ayub,14,12,2,0,out,caught,116.67
+1512753,Pakistan Vs Namibia,Pakistan,Agha Salman,38,23,3,2,out,caught,165.22
+1512753,Pakistan Vs Namibia,Pakistan,Khawaja Nafay,5,5,1,0,out,caught and bowled,100.0
+1512753,Pakistan Vs Namibia,Pakistan,Shadab Khan,36,22,1,3,not_out,,163.64
+1512753,Pakistan Vs Namibia,Namibia,L Steenkamp,23,22,3,1,out,caught,104.55
+1512753,Pakistan Vs Namibia,Namibia,JN Frylinck,9,11,1,0,out,bowled,81.82
+1512753,Pakistan Vs Namibia,Namibia,JN Loftie-Eaton,5,5,1,0,out,run out,100.0
+1512753,Pakistan Vs Namibia,Namibia,MG Erasmus,7,6,1,0,out,caught,116.67
+1512753,Pakistan Vs Namibia,Namibia,A Busing-Volschenk,20,20,1,1,out,stumped,100.0
+1512753,Pakistan Vs Namibia,Namibia,JJ Smit,9,13,0,0,out,caught,69.23
+1512753,Pakistan Vs Namibia,Namibia,ZE Green,7,9,0,0,out,caught,77.78
+1512753,Pakistan Vs Namibia,Namibia,R Trumpelmann,0,2,0,0,out,bowled,0.0
+1512753,Pakistan Vs Namibia,Namibia,WP Myburgh,8,14,0,0,out,caught,57.14
+1512753,Pakistan Vs Namibia,Namibia,BM Scholtz,1,2,0,0,out,bowled,50.0
+1512753,Pakistan Vs Namibia,Namibia,JT Brassell,1,1,0,0,not_out,,100.0
+1512754,India Vs Netherlands,India,Abhishek Sharma,0,3,0,0,out,bowled,0.0
+1512754,India Vs Netherlands,India,Tilak Varma,31,27,3,1,out,caught,114.81
+1512754,India Vs Netherlands,India,Ishan Kishan,18,7,2,1,out,bowled,257.14
+1512754,India Vs Netherlands,India,SA Yadav,34,28,2,1,out,caught,121.43
+1512754,India Vs Netherlands,India,S Dube,66,31,4,6,out,caught,212.9
+1512754,India Vs Netherlands,India,HH Pandya,30,21,0,3,out,caught,142.86
+1512754,India Vs Netherlands,India,RK Singh,6,3,0,1,not_out,,200.0
+1512754,India Vs Netherlands,Netherlands,M Levitt,24,23,4,0,out,caught,104.35
+1512754,India Vs Netherlands,Netherlands,MP O'Dowd,20,18,2,1,out,bowled,111.11
+1512754,India Vs Netherlands,Netherlands,BFW de Leede,33,23,3,1,out,caught,143.48
+1512754,India Vs Netherlands,Netherlands,CN Ackermann,23,15,1,2,out,caught,153.33
+1512754,India Vs Netherlands,Netherlands,A Dutt,0,1,0,0,out,bowled,0.0
+1512754,India Vs Netherlands,Netherlands,SA Edwards,15,10,2,0,out,bowled,150.0
+1512754,India Vs Netherlands,Netherlands,ZB Lion-Cachet,26,16,1,1,out,caught,162.5
+1512754,India Vs Netherlands,Netherlands,NRJ Croes,25,12,5,0,not_out,,208.33
+1512754,India Vs Netherlands,Netherlands,LV van Beek,4,2,1,0,not_out,,200.0
+1512755,West Indies Vs Italy,West Indies,BA King,4,6,0,0,out,caught,66.67
+1512755,West Indies Vs Italy,West Indies,SD Hope,75,46,6,4,out,bowled,163.04
+1512755,West Indies Vs Italy,West Indies,SO Hetmyer,1,4,0,0,out,caught,25.0
+1512755,West Indies Vs Italy,West Indies,RL Chase,24,25,2,0,out,caught,96.0
+1512755,West Indies Vs Italy,West Indies,R Powell,9,9,0,1,out,caught,100.0
+1512755,West Indies Vs Italy,West Indies,SE Rutherford,24,15,2,1,not_out,,160.0
+1512755,West Indies Vs Italy,West Indies,JO Holder,9,7,0,1,out,caught,128.57
+1512755,West Indies Vs Italy,West Indies,MW Forde,16,8,3,0,not_out,,200.0
+1512755,West Indies Vs Italy,Italy,J Mosca,2,5,0,0,out,bowled,40.0
+1512755,West Indies Vs Italy,Italy,AJ Mosca,19,12,1,2,out,caught,158.33
+1512755,West Indies Vs Italy,Italy,Syed Naqvi,6,10,0,0,out,caught,60.0
+1512755,West Indies Vs Italy,Italy,JT Smuts,24,27,3,0,out,caught,88.89
+1512755,West Indies Vs Italy,Italy,HJ Manenti,8,10,0,1,out,caught,80.0
+1512755,West Indies Vs Italy,Italy,BAD Manenti,26,21,2,1,out,bowled,123.81
+1512755,West Indies Vs Italy,Italy,G Stewart,12,7,0,1,out,caught,171.43
+1512755,West Indies Vs Italy,Italy,GP Meade,4,8,0,0,out,caught,50.0
+1512755,West Indies Vs Italy,Italy,TJ Draca,5,3,1,0,out,caught,166.67
+1512755,West Indies Vs Italy,Italy,CJPF Kalugamage,2,3,0,0,not_out,,66.67
+1512755,West Indies Vs Italy,Italy,Ali Hasan,0,2,0,0,out,caught,0.0
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,P Nissanka,62,41,8,0,out,caught,151.22
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,MDKJ Perera,22,14,4,0,out,caught,157.14
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,BKG Mendis,14,20,0,0,out,stumped,70.0
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,P Rathnayake,44,25,3,2,out,caught,176.0
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,PHKD Mendis,7,5,1,0,out,caught and bowled,140.0
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,MD Shanaka,6,7,0,0,out,caught,85.71
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,DN Wellalage,15,8,3,0,not_out,,187.5
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,MADI Hemantha,0,1,0,0,out,caught,0.0
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,BJ Bennett,63,48,8,0,not_out,,131.25
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,T Marumani,34,26,5,1,out,caught and bowled,130.77
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,RP Burl,23,12,2,1,out,caught,191.67
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,Sikandar Raza,45,26,2,4,out,caught,173.08
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,T Musekiwa,1,2,0,0,out,caught,50.0
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,T Munyonga,8,3,0,1,not_out,,266.67
+1512758,Oman Vs Australia,Oman,Aamir Kaleem,0,1,0,0,out,bowled,0.0
+1512758,Oman Vs Australia,Oman,K Sonavale,12,11,2,0,out,bowled,109.09
+1512758,Oman Vs Australia,Oman,Jatinder Singh,17,15,3,0,out,bowled,113.33
+1512758,Oman Vs Australia,Oman,Hammad Mirza,16,13,1,1,out,bowled,123.08
+1512758,Oman Vs Australia,Oman,Wasim Ali,32,33,4,0,out,bowled,96.97
+1512758,Oman Vs Australia,Oman,Mohammad Nadeem,2,3,0,0,out,lbw,66.67
+1512758,Oman Vs Australia,Oman,V Shukla,9,8,1,0,out,caught,112.5
+1512758,Oman Vs Australia,Oman,J Ramanandi,1,3,0,0,out,lbw,33.33
+1512758,Oman Vs Australia,Oman,Shakeel Ahmed,3,7,0,0,out,caught,42.86
+1512758,Oman Vs Australia,Oman,Jay Odedra,4,3,1,0,not_out,,133.33
+1512758,Oman Vs Australia,Oman,Shafiq Jan,0,1,0,0,out,bowled,0.0
+1512758,Oman Vs Australia,Australia,MR Marsh,64,33,7,4,not_out,,193.94
+1512758,Oman Vs Australia,Australia,TM Head,32,19,6,0,out,caught and bowled,168.42
+1512758,Oman Vs Australia,Australia,JP Inglis,12,6,2,0,not_out,,200.0
+1512760,England Vs Sri Lanka,England,PD Salt,62,40,6,2,out,caught,155.0
+1512760,England Vs Sri Lanka,England,JC Buttler,7,14,0,0,out,lbw,50.0
+1512760,England Vs Sri Lanka,England,JG Bethell,3,4,0,0,out,caught,75.0
+1512760,England Vs Sri Lanka,England,T Banton,6,7,0,0,out,run out,85.71
+1512760,England Vs Sri Lanka,England,HC Brook,14,7,1,1,out,lbw,200.0
+1512760,England Vs Sri Lanka,England,SM Curran,11,11,0,1,out,caught,100.0
+1512760,England Vs Sri Lanka,England,WG Jacks,21,14,4,0,out,caught,150.0
+1512760,England Vs Sri Lanka,England,LA Dawson,6,11,0,0,out,caught,54.55
+1512760,England Vs Sri Lanka,England,J Overton,10,10,0,1,not_out,,100.0
+1512760,England Vs Sri Lanka,England,JC Archer,0,1,0,0,out,caught,0.0
+1512760,England Vs Sri Lanka,England,AU Rashid,1,1,0,0,not_out,,100.0
+1512760,England Vs Sri Lanka,Sri Lanka,P Nissanka,9,8,2,0,out,caught,112.5
+1512760,England Vs Sri Lanka,Sri Lanka,K Mishara,6,11,1,0,out,caught,54.55
+1512760,England Vs Sri Lanka,Sri Lanka,BKG Mendis,4,4,1,0,out,caught and bowled,100.0
+1512760,England Vs Sri Lanka,Sri Lanka,P Rathnayake,0,1,0,0,out,caught,0.0
+1512760,England Vs Sri Lanka,Sri Lanka,DN Wellalage,10,10,2,0,out,caught,100.0
+1512760,England Vs Sri Lanka,Sri Lanka,PHKD Mendis,13,11,1,1,out,caught and bowled,118.18
+1512760,England Vs Sri Lanka,Sri Lanka,MD Shanaka,30,24,1,2,out,caught,125.0
+1512760,England Vs Sri Lanka,Sri Lanka,MADI Hemantha,5,8,0,0,out,hit wicket,62.5
+1512760,England Vs Sri Lanka,Sri Lanka,PVD Chameera,6,13,0,0,out,bowled,46.15
+1512760,England Vs Sri Lanka,Sri Lanka,M Theekshana,10,8,1,0,not_out,,125.0
+1512760,England Vs Sri Lanka,Sri Lanka,D Madushanka,0,2,0,0,out,bowled,0.0
+1512761,South Africa Vs India,South Africa,AK Markram,4,7,0,0,out,caught,57.14
+1512761,South Africa Vs India,South Africa,Q de Kock,6,7,1,0,out,bowled,85.71
+1512761,South Africa Vs India,South Africa,RD Rickelton,7,7,0,1,out,caught,100.0
+1512761,South Africa Vs India,South Africa,D Brevis,45,29,3,3,out,caught,155.17
+1512761,South Africa Vs India,South Africa,DA Miller,63,35,7,3,out,caught,180.0
+1512761,South Africa Vs India,South Africa,T Stubbs,44,24,1,3,not_out,,183.33
+1512761,South Africa Vs India,South Africa,M Jansen,2,6,0,0,out,caught,33.33
+1512761,South Africa Vs India,South Africa,C Bosch,5,6,1,0,out,caught and bowled,83.33
+1512761,South Africa Vs India,South Africa,K Rabada,0,1,0,0,not_out,,0.0
+1512761,South Africa Vs India,India,Ishan Kishan,0,4,0,0,out,caught,0.0
+1512761,South Africa Vs India,India,Tilak Varma,1,2,0,0,out,caught,50.0
+1512761,South Africa Vs India,India,Abhishek Sharma,15,12,2,1,out,caught,125.0
+1512761,South Africa Vs India,India,SA Yadav,18,22,2,0,out,caught,81.82
+1512761,South Africa Vs India,India,Washington Sundar,11,11,0,1,out,caught,100.0
+1512761,South Africa Vs India,India,S Dube,42,37,1,3,out,caught,113.51
+1512761,South Africa Vs India,India,HH Pandya,18,17,0,1,out,caught,105.88
+1512761,South Africa Vs India,India,RK Singh,0,2,0,0,out,caught,0.0
+1512761,South Africa Vs India,India,Arshdeep Singh,1,2,0,0,out,caught,50.0
+1512761,South Africa Vs India,India,CV Varun,0,3,0,0,not_out,,0.0
+1512761,South Africa Vs India,India,JJ Bumrah,0,1,0,0,out,caught,0.0
+1512762,West Indies Vs Zimbabwe,West Indies,BA King,9,12,0,1,out,caught,75.0
+1512762,West Indies Vs Zimbabwe,West Indies,SD Hope,14,12,2,0,out,caught,116.67
+1512762,West Indies Vs Zimbabwe,West Indies,SO Hetmyer,85,34,7,7,out,caught,250.0
+1512762,West Indies Vs Zimbabwe,West Indies,R Powell,59,35,4,4,out,caught,168.57
+1512762,West Indies Vs Zimbabwe,West Indies,SE Rutherford,31,13,3,2,not_out,,238.46
+1512762,West Indies Vs Zimbabwe,West Indies,R Shepherd,21,10,0,3,out,caught,210.0
+1512762,West Indies Vs Zimbabwe,West Indies,JO Holder,13,4,0,2,out,caught,325.0
+1512762,West Indies Vs Zimbabwe,West Indies,MW Forde,1,1,0,0,not_out,,100.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,T Marumani,14,8,2,1,out,caught,175.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,BJ Bennett,5,5,1,0,out,bowled,100.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,RP Burl,0,3,0,0,out,caught,0.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,Sikandar Raza,27,20,2,2,out,bowled,135.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,D Myers,28,15,3,2,out,bowled,186.67
+1512762,West Indies Vs Zimbabwe,Zimbabwe,T Munyonga,14,16,0,1,out,caught,87.5
+1512762,West Indies Vs Zimbabwe,Zimbabwe,T Musekiwa,0,1,0,0,out,bowled,0.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,B Evans,43,21,2,5,out,caught,204.76
+1512762,West Indies Vs Zimbabwe,Zimbabwe,AG Cremer,0,6,0,0,out,caught and bowled,0.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,B Muzarabani,0,5,0,0,out,caught,0.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,R Ngarava,7,6,0,1,not_out,,116.67
+1512763,Pakistan Vs England,Pakistan,Sahibzada Farhan,63,45,7,2,out,lbw,140.0
+1512763,Pakistan Vs England,Pakistan,Saim Ayub,7,7,1,0,out,caught,100.0
+1512763,Pakistan Vs England,Pakistan,Agha Salman,5,6,1,0,out,caught,83.33
+1512763,Pakistan Vs England,Pakistan,Babar Azam,25,24,2,0,out,bowled,104.17
+1512763,Pakistan Vs England,Pakistan,Fakhar Zaman,25,16,2,2,out,caught,156.25
+1512763,Pakistan Vs England,Pakistan,Shadab Khan,23,11,4,0,out,run out,209.09
+1512763,Pakistan Vs England,Pakistan,Usman Khan,8,5,0,1,out,caught,160.0
+1512763,Pakistan Vs England,Pakistan,Mohammad Nawaz,0,1,0,0,out,lbw,0.0
+1512763,Pakistan Vs England,Pakistan,Shaheen Shah Afridi,2,3,0,0,out,caught,66.67
+1512763,Pakistan Vs England,Pakistan,Salman Mirza,2,3,0,0,not_out,,66.67
+1512763,Pakistan Vs England,England,PD Salt,0,1,0,0,out,caught,0.0
+1512763,Pakistan Vs England,England,HC Brook,100,51,10,4,out,bowled,196.08
+1512763,Pakistan Vs England,England,JC Buttler,2,3,0,0,out,caught,66.67
+1512763,Pakistan Vs England,England,JG Bethell,8,10,1,0,out,caught,80.0
+1512763,Pakistan Vs England,England,T Banton,2,6,0,0,out,caught,33.33
+1512763,Pakistan Vs England,England,SM Curran,16,15,1,0,out,caught,106.67
+1512763,Pakistan Vs England,England,WG Jacks,28,23,1,2,out,bowled,121.74
+1512763,Pakistan Vs England,England,LA Dawson,1,1,0,0,not_out,,100.0
+1512763,Pakistan Vs England,England,J Overton,0,3,0,0,out,stumped,0.0
+1512763,Pakistan Vs England,England,JC Archer,5,2,1,0,not_out,,250.0
+1512764,New Zealand Vs Sri Lanka,New Zealand,TL Seifert,8,9,1,0,out,caught,88.89
+1512764,New Zealand Vs Sri Lanka,New Zealand,FH Allen,23,13,3,1,out,caught and bowled,176.92
+1512764,New Zealand Vs Sri Lanka,New Zealand,R Ravindra,32,22,3,1,out,caught,145.45
+1512764,New Zealand Vs Sri Lanka,New Zealand,GD Phillips,18,18,1,0,out,bowled,100.0
+1512764,New Zealand Vs Sri Lanka,New Zealand,DJ Mitchell,3,7,0,0,out,bowled,42.86
+1512764,New Zealand Vs Sri Lanka,New Zealand,MS Chapman,0,2,0,0,out,bowled,0.0
+1512764,New Zealand Vs Sri Lanka,New Zealand,MJ Santner,47,26,2,4,out,caught,180.77
+1512764,New Zealand Vs Sri Lanka,New Zealand,CE McConchie,31,23,3,2,not_out,,134.78
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,P Nissanka,0,1,0,0,out,bowled,0.0
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,KIC Asalanka,5,9,1,0,out,caught,55.56
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,BKG Mendis,11,22,1,0,out,stumped,50.0
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,P Rathnayake,10,18,0,0,out,stumped,55.56
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,PHKD Mendis,31,23,4,0,out,caught,134.78
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,MD Shanaka,3,5,0,0,out,caught,60.0
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,MADI Hemantha,3,6,0,0,out,caught,50.0
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,DN Wellalage,29,23,2,1,out,caught,126.09
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,PVD Chameera,7,12,0,0,not_out,,58.33
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,M Theekshana,1,1,0,0,not_out,,100.0
+1512765,West Indies Vs South Africa,West Indies,BA King,21,11,5,0,out,caught,190.91
+1512765,West Indies Vs South Africa,West Indies,SD Hope,16,6,1,2,out,caught,266.67
+1512765,West Indies Vs South Africa,West Indies,SO Hetmyer,2,3,0,0,out,caught,66.67
+1512765,West Indies Vs South Africa,West Indies,R Powell,9,11,1,0,out,caught,81.82
+1512765,West Indies Vs South Africa,West Indies,RL Chase,2,2,0,0,out,bowled,100.0
+1512765,West Indies Vs South Africa,West Indies,SE Rutherford,12,10,0,1,out,caught,120.0
+1512765,West Indies Vs South Africa,West Indies,JO Holder,49,31,4,3,out,run out,158.06
+1512765,West Indies Vs South Africa,West Indies,MW Forde,11,9,1,1,out,caught,122.22
+1512765,West Indies Vs South Africa,West Indies,R Shepherd,52,37,3,4,not_out,,140.54
+1512765,West Indies Vs South Africa,South Africa,AK Markram,82,46,7,4,not_out,,178.26
+1512765,West Indies Vs South Africa,South Africa,Q de Kock,47,24,4,4,out,caught,195.83
+1512765,West Indies Vs South Africa,South Africa,RD Rickelton,45,28,4,2,not_out,,160.71
+1512766,India Vs Zimbabwe,India,SV Samson,24,15,1,2,out,caught,160.0
+1512766,India Vs Zimbabwe,India,Abhishek Sharma,55,30,4,4,out,caught,183.33
+1512766,India Vs Zimbabwe,India,Ishan Kishan,38,24,4,1,out,caught,158.33
+1512766,India Vs Zimbabwe,India,SA Yadav,33,13,3,2,out,caught,253.85
+1512766,India Vs Zimbabwe,India,HH Pandya,50,23,2,4,not_out,,217.39
+1512766,India Vs Zimbabwe,India,Tilak Varma,44,16,3,4,not_out,,275.0
+1512766,India Vs Zimbabwe,Zimbabwe,BJ Bennett,97,59,8,6,not_out,,164.41
+1512766,India Vs Zimbabwe,Zimbabwe,T Marumani,20,20,0,2,out,caught,100.0
+1512766,India Vs Zimbabwe,Zimbabwe,D Myers,6,9,0,0,out,caught,66.67
+1512766,India Vs Zimbabwe,Zimbabwe,Sikandar Raza,31,21,2,2,out,caught,147.62
+1512766,India Vs Zimbabwe,Zimbabwe,RP Burl,0,2,0,0,out,lbw,0.0
+1512766,India Vs Zimbabwe,Zimbabwe,T Munyonga,11,6,2,0,out,bowled,183.33
+1512766,India Vs Zimbabwe,Zimbabwe,T Musekiwa,7,4,0,1,out,caught,175.0
+1512766,India Vs Zimbabwe,Zimbabwe,B Evans,1,1,0,0,not_out,,100.0
+1512767,New Zealand Vs England,New Zealand,TL Seifert,35,25,3,2,out,stumped,140.0
+1512767,New Zealand Vs England,New Zealand,FH Allen,29,19,0,3,out,caught,152.63
+1512767,New Zealand Vs England,New Zealand,R Ravindra,11,13,1,0,out,caught,84.62
+1512767,New Zealand Vs England,New Zealand,GD Phillips,39,28,4,1,out,bowled,139.29
+1512767,New Zealand Vs England,New Zealand,MS Chapman,15,9,2,0,out,stumped,166.67
+1512767,New Zealand Vs England,New Zealand,DJ Mitchell,3,8,0,0,out,caught,37.5
+1512767,New Zealand Vs England,New Zealand,MJ Santner,9,5,0,1,not_out,,180.0
+1512767,New Zealand Vs England,New Zealand,CE McConchie,14,12,2,0,out,bowled,116.67
+1512767,New Zealand Vs England,New Zealand,MJ Henry,1,1,0,0,not_out,,100.0
+1512767,New Zealand Vs England,England,PD Salt,2,4,0,0,out,caught,50.0
+1512767,New Zealand Vs England,England,HC Brook,26,24,3,1,out,caught,108.33
+1512767,New Zealand Vs England,England,JC Buttler,0,2,0,0,out,caught,0.0
+1512767,New Zealand Vs England,England,JG Bethell,21,16,4,0,out,caught,131.25
+1512767,New Zealand Vs England,England,T Banton,33,24,3,1,out,caught,137.5
+1512767,New Zealand Vs England,England,SM Curran,24,22,2,1,out,caught,109.09
+1512767,New Zealand Vs England,England,WG Jacks,32,18,4,1,not_out,,177.78
+1512767,New Zealand Vs England,England,Rehan Ahmed,19,7,1,2,not_out,,271.43
+1512768,Pakistan Vs Sri Lanka,Pakistan,Sahibzada Farhan,100,60,9,5,out,caught,166.67
+1512768,Pakistan Vs Sri Lanka,Pakistan,Fakhar Zaman,84,42,9,4,out,bowled,200.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Khawaja Nafay,2,3,0,0,out,caught,66.67
+1512768,Pakistan Vs Sri Lanka,Pakistan,Shadab Khan,7,5,1,0,out,run out,140.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Mohammad Nawaz,0,1,0,0,out,caught,0.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Agha Salman,0,2,0,0,out,caught,0.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Usman Khan,8,4,1,0,not_out,,200.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Shaheen Shah Afridi,4,2,1,0,out,lbw,200.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Naseem Shah,1,1,0,0,out,run out,100.0
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,P Nissanka,3,7,0,0,out,caught,42.86
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,K Mishara,26,15,4,1,out,bowled,173.33
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,KIC Asalanka,25,18,1,2,out,bowled,138.89
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,P Rathnayake,58,37,4,3,out,caught,156.76
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,PHKD Mendis,3,6,0,0,out,bowled,50.0
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,J Liyanage,5,3,1,0,out,bowled,166.67
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,MD Shanaka,76,31,2,8,not_out,,245.16
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,DN Wellalage,2,3,0,0,not_out,,66.67
+1512769,Zimbabwe Vs South Africa,Zimbabwe,T Marumani,7,7,1,0,out,bowled,100.0
+1512769,Zimbabwe Vs South Africa,Zimbabwe,BJ Bennett,15,13,1,1,out,caught,115.38
+1512769,Zimbabwe Vs South Africa,Zimbabwe,D Myers,11,16,1,0,out,caught,68.75
+1512769,Zimbabwe Vs South Africa,Zimbabwe,Sikandar Raza,73,43,8,4,out,caught,169.77
+1512769,Zimbabwe Vs South Africa,Zimbabwe,RP Burl,5,5,0,0,out,lbw,100.0
+1512769,Zimbabwe Vs South Africa,Zimbabwe,T Munyonga,2,5,0,0,out,bowled,40.0
+1512769,Zimbabwe Vs South Africa,Zimbabwe,C Madande,26,20,3,0,not_out,,130.0
+1512769,Zimbabwe Vs South Africa,Zimbabwe,B Evans,8,11,0,1,out,bowled,72.73
+1512769,Zimbabwe Vs South Africa,Zimbabwe,WP Masakadza,1,1,0,0,not_out,,100.0
+1512769,Zimbabwe Vs South Africa,South Africa,AK Markram,4,5,0,0,out,bowled,80.0
+1512769,Zimbabwe Vs South Africa,South Africa,Q de Kock,0,2,0,0,out,caught,0.0
+1512769,Zimbabwe Vs South Africa,South Africa,RD Rickelton,31,22,0,4,out,caught,140.91
+1512769,Zimbabwe Vs South Africa,South Africa,D Brevis,42,18,2,4,out,caught,233.33
+1512769,Zimbabwe Vs South Africa,South Africa,DA Miller,22,16,2,2,out,caught,137.5
+1512769,Zimbabwe Vs South Africa,South Africa,T Stubbs,21,24,0,0,not_out,,87.5
+1512769,Zimbabwe Vs South Africa,South Africa,GF Linde,30,21,2,1,not_out,,142.86
+1512770,West Indies Vs India,West Indies,SD Hope,32,33,3,1,out,bowled,96.97
+1512770,West Indies Vs India,West Indies,RL Chase,40,25,5,1,out,caught,160.0
+1512770,West Indies Vs India,West Indies,SO Hetmyer,27,12,1,2,out,caught,225.0
+1512770,West Indies Vs India,West Indies,SE Rutherford,14,9,0,1,out,caught,155.56
+1512770,West Indies Vs India,West Indies,R Powell,34,19,3,2,not_out,,178.95
+1512770,West Indies Vs India,West Indies,JO Holder,37,22,2,3,not_out,,168.18
+1512770,West Indies Vs India,India,Abhishek Sharma,10,11,2,0,out,caught,90.91
+1512770,West Indies Vs India,India,SV Samson,97,50,12,4,not_out,,194.0
+1512770,West Indies Vs India,India,Ishan Kishan,10,6,2,0,out,caught,166.67
+1512770,West Indies Vs India,India,SA Yadav,18,16,1,1,out,caught,112.5
+1512770,West Indies Vs India,India,Tilak Varma,27,15,4,1,out,caught,180.0
+1512770,West Indies Vs India,India,HH Pandya,17,14,2,0,out,caught,121.43
+1512770,West Indies Vs India,India,S Dube,8,4,2,0,not_out,,200.0
+1512771,South Africa Vs New Zealand,South Africa,AK Markram,18,20,1,1,out,caught,90.0
+1512771,South Africa Vs New Zealand,South Africa,Q de Kock,10,8,1,1,out,caught,125.0
+1512771,South Africa Vs New Zealand,South Africa,RD Rickelton,0,1,0,0,out,caught,0.0
+1512771,South Africa Vs New Zealand,South Africa,D Brevis,34,27,3,2,out,caught,125.93
+1512771,South Africa Vs New Zealand,South Africa,DA Miller,6,6,0,0,out,caught,100.0
+1512771,South Africa Vs New Zealand,South Africa,M Jansen,55,30,2,5,not_out,,183.33
+1512771,South Africa Vs New Zealand,South Africa,T Stubbs,29,24,2,1,out,bowled,120.83
+1512771,South Africa Vs New Zealand,South Africa,C Bosch,2,3,0,0,out,bowled,66.67
+1512771,South Africa Vs New Zealand,South Africa,K Rabada,0,1,0,0,out,caught,0.0
+1512771,South Africa Vs New Zealand,South Africa,KA Maharaj,1,1,0,0,not_out,,100.0
+1512771,South Africa Vs New Zealand,New Zealand,TL Seifert,58,33,7,2,out,bowled,175.76
+1512771,South Africa Vs New Zealand,New Zealand,FH Allen,100,33,10,8,not_out,,303.03
+1512771,South Africa Vs New Zealand,New Zealand,R Ravindra,13,11,2,0,not_out,,118.18
+1512772,India Vs England,India,SV Samson,89,42,8,7,out,caught,211.9
+1512772,India Vs England,India,Abhishek Sharma,9,7,2,0,out,caught,128.57
+1512772,India Vs England,India,Ishan Kishan,39,18,4,2,out,caught,216.67
+1512772,India Vs England,India,S Dube,43,25,1,4,out,run out,172.0
+1512772,India Vs England,India,SA Yadav,11,6,0,1,out,stumped,183.33
+1512772,India Vs England,India,HH Pandya,27,12,3,2,out,run out,225.0
+1512772,India Vs England,India,Tilak Varma,21,7,0,3,out,bowled,300.0
+1512772,India Vs England,India,AR Patel,2,2,0,0,not_out,,100.0
+1512772,India Vs England,India,CV Varun,0,1,0,0,not_out,,0.0
+1512772,India Vs England,England,PD Salt,5,3,1,0,out,caught,166.67
+1512772,India Vs England,England,JC Buttler,25,17,4,1,out,bowled,147.06
+1512772,India Vs England,England,HC Brook,7,6,1,0,out,caught,116.67
+1512772,India Vs England,England,JG Bethell,105,48,8,7,out,run out,218.75
+1512772,India Vs England,England,T Banton,17,5,1,2,out,bowled,340.0
+1512772,India Vs England,England,WG Jacks,35,20,4,2,out,caught,175.0
+1512772,India Vs England,England,SM Curran,18,14,2,0,out,caught,128.57
+1512772,India Vs England,England,J Overton,2,3,0,0,not_out,,66.67
+1512772,India Vs England,England,JC Archer,19,4,0,3,not_out,,475.0
+1512773,India Vs New Zealand,India,SV Samson,89,46,5,8,out,caught,193.48
+1512773,India Vs New Zealand,India,Abhishek Sharma,52,21,6,3,out,caught,247.62
+1512773,India Vs New Zealand,India,Ishan Kishan,54,25,4,4,out,caught,216.0
+1512773,India Vs New Zealand,India,HH Pandya,18,13,1,1,out,caught,138.46
+1512773,India Vs New Zealand,India,SA Yadav,0,1,0,0,out,caught,0.0
+1512773,India Vs New Zealand,India,Tilak Varma,8,6,0,0,not_out,,133.33
+1512773,India Vs New Zealand,India,S Dube,26,8,3,2,not_out,,325.0
+1512773,India Vs New Zealand,New Zealand,TL Seifert,52,26,2,5,out,caught,200.0
+1512773,India Vs New Zealand,New Zealand,FH Allen,9,7,1,0,out,caught,128.57
+1512773,India Vs New Zealand,New Zealand,R Ravindra,1,2,0,0,out,caught,50.0
+1512773,India Vs New Zealand,New Zealand,GD Phillips,5,5,1,0,out,bowled,100.0
+1512773,India Vs New Zealand,New Zealand,MS Chapman,3,8,0,0,out,bowled,37.5
+1512773,India Vs New Zealand,New Zealand,DJ Mitchell,17,11,0,2,out,caught,154.55
+1512773,India Vs New Zealand,New Zealand,MJ Santner,43,35,3,2,out,bowled,122.86
+1512773,India Vs New Zealand,New Zealand,JDS Neesham,8,7,1,0,out,bowled,114.29
+1512773,India Vs New Zealand,New Zealand,MJ Henry,0,1,0,0,out,bowled,0.0
+1512773,India Vs New Zealand,New Zealand,LH Ferguson,6,7,0,0,not_out,,85.71
+1512773,India Vs New Zealand,New Zealand,JA Duffy,3,5,0,0,out,caught,60.0

@@ -1,0 +1,599 @@
+match_id,match,team,bowler,overs,balls,runs_conceded,wickets,wides,noballs,dots,fours_conceded,sixes_conceded,economy
+1512719,Netherlands Vs Pakistan,Pakistan,Shaheen Shah Afridi,3.0,18,28,1,0,0,8,4,1,9.33
+1512719,Netherlands Vs Pakistan,Pakistan,Salman Mirza,3.5,23,24,3,2,0,13,4,0,6.26
+1512719,Netherlands Vs Pakistan,Pakistan,Mohammad Nawaz,4.0,24,38,2,0,0,6,5,1,9.5
+1512719,Netherlands Vs Pakistan,Pakistan,Shadab Khan,4.0,24,26,0,0,0,6,2,0,6.5
+1512719,Netherlands Vs Pakistan,Pakistan,Abrar Ahmed,4.0,24,23,2,0,0,8,2,0,5.75
+1512719,Netherlands Vs Pakistan,Pakistan,Saim Ayub,1.0,6,7,2,0,0,2,1,0,7.0
+1512719,Netherlands Vs Pakistan,Netherlands,A Dutt,4.0,24,33,2,0,0,11,3,2,8.25
+1512719,Netherlands Vs Pakistan,Netherlands,LV van Beek,4.0,24,46,1,0,0,11,4,4,11.5
+1512719,Netherlands Vs Pakistan,Netherlands,K Klein,3.0,18,23,1,1,0,7,3,0,7.67
+1512719,Netherlands Vs Pakistan,Netherlands,RE van der Merwe,3.0,18,13,1,0,0,5,0,0,4.33
+1512719,Netherlands Vs Pakistan,Netherlands,PA van Meekeren,4.0,24,20,2,1,0,12,2,0,5.0
+1512719,Netherlands Vs Pakistan,Netherlands,BFW de Leede,1.3,9,13,0,0,0,2,2,0,8.67
+1512720,West Indies Vs Scotland,Scotland,BJ McMullen,1.0,6,7,0,0,0,2,1,0,7.0
+1512720,West Indies Vs Scotland,Scotland,BJ Currie,4.0,24,23,2,1,0,13,2,1,5.75
+1512720,West Indies Vs Scotland,Scotland,MRJ Watt,4.0,24,38,0,0,0,8,2,3,9.5
+1512720,West Indies Vs Scotland,Scotland,SM Sharif,4.0,24,46,1,2,0,7,5,2,11.5
+1512720,West Indies Vs Scotland,Scotland,O Davidson,3.0,18,23,1,0,0,4,0,2,7.67
+1512720,West Indies Vs Scotland,Scotland,MA Leask,4.0,24,42,1,1,0,6,3,3,10.5
+1512720,West Indies Vs Scotland,West Indies,MW Forde,2.0,12,15,0,0,0,5,1,1,7.5
+1512720,West Indies Vs Scotland,West Indies,JO Holder,3.5,23,30,3,3,0,9,4,0,7.83
+1512720,West Indies Vs Scotland,West Indies,R Shepherd,3.0,18,20,5,0,0,7,1,1,6.67
+1512720,West Indies Vs Scotland,West Indies,S Joseph,4.0,24,26,1,2,1,11,3,0,6.5
+1512720,West Indies Vs Scotland,West Indies,G Motie,4.0,24,29,1,1,0,6,1,1,7.25
+1512720,West Indies Vs Scotland,West Indies,AJ Hosein,2.0,12,26,0,0,0,1,1,2,13.0
+1512721,India Vs United States of America,United States of America,SN Netravalkar,4.0,24,65,0,0,0,6,7,5,16.25
+1512721,India Vs United States of America,United States of America,Ali Khan,2.0,12,13,1,0,0,7,1,1,6.5
+1512721,India Vs United States of America,United States of America,SC van Schalkwyk,4.0,24,25,4,1,0,12,2,1,6.25
+1512721,India Vs United States of America,United States of America,Mohammad Mohsin,4.0,24,16,1,0,0,13,1,0,4.0
+1512721,India Vs United States of America,United States of America,Shubham Ranjane,2.0,12,16,0,1,0,6,3,0,8.0
+1512721,India Vs United States of America,United States of America,Harmeet Singh,4.0,24,26,2,1,0,11,4,0,6.5
+1512721,India Vs United States of America,India,Arshdeep Singh,4.0,24,18,2,1,0,12,2,0,4.5
+1512721,India Vs United States of America,India,Mohammed Siraj,4.0,24,29,3,1,0,12,2,2,7.25
+1512721,India Vs United States of America,India,CV Varun,4.0,24,24,1,0,0,10,1,1,6.0
+1512721,India Vs United States of America,India,AR Patel,4.0,24,24,2,0,0,10,0,2,6.0
+1512721,India Vs United States of America,India,HH Pandya,4.0,24,34,0,1,0,7,2,2,8.5
+1512723,England Vs Nepal,Nepal,Karan KC,3.0,18,35,0,0,0,6,2,3,11.67
+1512723,England Vs Nepal,Nepal,S Malla,3.0,18,35,1,0,0,5,4,2,11.67
+1512723,England Vs Nepal,Nepal,DS Airee,3.0,18,23,2,1,0,7,2,1,7.67
+1512723,England Vs Nepal,Nepal,NK Yadav,3.0,18,25,2,2,0,7,2,1,8.33
+1512723,England Vs Nepal,Nepal,S Lamichhane,4.0,24,25,1,0,0,11,2,1,6.25
+1512723,England Vs Nepal,Nepal,K Bhurtel,4.0,24,40,0,1,0,9,2,3,10.0
+1512723,England Vs Nepal,England,L Wood,3.0,18,31,1,3,0,8,4,1,10.33
+1512723,England Vs Nepal,England,JC Archer,4.0,24,42,1,3,0,9,3,3,10.5
+1512723,England Vs Nepal,England,LA Dawson,4.0,24,21,2,2,0,10,1,0,5.25
+1512723,England Vs Nepal,England,WG Jacks,2.0,12,17,1,1,0,3,2,0,8.5
+1512723,England Vs Nepal,England,AU Rashid,3.0,18,42,0,0,0,3,4,3,14.0
+1512723,England Vs Nepal,England,SM Curran,4.0,24,27,1,1,0,8,3,0,6.75
+1512724,Sri Lanka Vs Ireland,Ireland,MJ Humphreys,4.0,24,44,0,0,0,4,2,2,11.0
+1512724,Sri Lanka Vs Ireland,Ireland,MR Adair,4.0,24,33,1,2,0,8,4,0,8.25
+1512724,Sri Lanka Vs Ireland,Ireland,BJ McCarthy,3.0,18,40,2,5,1,8,5,1,13.33
+1512724,Sri Lanka Vs Ireland,Ireland,GH Dockrell,4.0,24,17,2,1,0,9,0,0,4.25
+1512724,Sri Lanka Vs Ireland,Ireland,GJ Delany,4.0,24,24,1,0,0,6,1,0,6.0
+1512724,Sri Lanka Vs Ireland,Ireland,HT Tector,1.0,6,5,0,0,0,2,0,0,5.0
+1512724,Sri Lanka Vs Ireland,Sri Lanka,PVD Chameera,3.0,18,25,1,0,0,8,4,0,8.33
+1512724,Sri Lanka Vs Ireland,Sri Lanka,M Theekshana,4.0,24,23,3,0,0,9,2,0,5.75
+1512724,Sri Lanka Vs Ireland,Sri Lanka,M Pathirana,2.5,17,26,2,1,0,4,4,0,9.18
+1512724,Sri Lanka Vs Ireland,Sri Lanka,DN Wellalage,4.0,24,28,1,1,0,8,1,1,7.0
+1512724,Sri Lanka Vs Ireland,Sri Lanka,PWH de Silva,4.0,24,25,3,0,0,7,1,0,6.25
+1512724,Sri Lanka Vs Ireland,Sri Lanka,MD Shanaka,2.0,12,12,0,0,0,3,0,0,6.0
+1512725,Scotland Vs Italy,Italy,Ali Hasan,4.0,24,21,1,0,0,11,2,0,5.25
+1512725,Scotland Vs Italy,Italy,G Stewart,4.0,24,44,1,2,0,6,4,2,11.0
+1512725,Scotland Vs Italy,Italy,TJ Draca,2.0,12,37,1,1,0,3,5,2,18.5
+1512725,Scotland Vs Italy,Italy,JT Smuts,4.0,24,38,1,1,0,8,4,1,9.5
+1512725,Scotland Vs Italy,Italy,BAD Manenti,2.0,12,20,0,1,0,7,1,2,10.0
+1512725,Scotland Vs Italy,Italy,HJ Manenti,1.0,6,15,0,1,0,1,1,1,15.0
+1512725,Scotland Vs Italy,Italy,CJPF Kalugamage,3.0,18,32,0,1,0,2,1,2,10.67
+1512725,Scotland Vs Italy,Scotland,MA Leask,4.0,24,17,4,0,0,14,2,0,4.25
+1512725,Scotland Vs Italy,Scotland,BJ Currie,2.0,12,12,1,1,0,6,1,0,6.0
+1512725,Scotland Vs Italy,Scotland,BTJ Wheal,2.4,16,29,1,0,0,5,1,3,10.88
+1512725,Scotland Vs Italy,Scotland,MRJ Watt,4.0,24,24,2,0,0,11,3,0,6.0
+1512725,Scotland Vs Italy,Scotland,O Davidson,3.0,18,39,1,1,0,4,2,3,13.0
+1512725,Scotland Vs Italy,Scotland,BJ McMullen,1.0,6,13,0,0,1,1,0,1,13.0
+1512726,Oman Vs Zimbabwe,Zimbabwe,R Ngarava,4.0,24,17,3,1,0,15,1,1,4.25
+1512726,Oman Vs Zimbabwe,Zimbabwe,B Muzarabani,4.0,24,16,3,1,0,14,2,0,4.0
+1512726,Oman Vs Zimbabwe,Zimbabwe,B Evans,3.5,23,18,3,0,0,12,2,0,4.7
+1512726,Oman Vs Zimbabwe,Zimbabwe,Sikandar Raza,4.0,24,17,1,0,0,8,0,0,4.25
+1512726,Oman Vs Zimbabwe,Zimbabwe,BJ Bennett,2.0,12,18,0,0,0,6,4,0,9.0
+1512726,Oman Vs Zimbabwe,Zimbabwe,WP Masakadza,2.0,12,12,0,0,0,5,1,0,6.0
+1512726,Oman Vs Zimbabwe,Oman,Shah Faisal,2.0,12,13,0,0,0,7,3,0,6.5
+1512726,Oman Vs Zimbabwe,Oman,Shakeel Ahmed,2.0,12,27,0,0,0,2,5,0,13.5
+1512726,Oman Vs Zimbabwe,Oman,Sufyan Mehmood,3.0,18,12,2,0,0,9,1,0,4.0
+1512726,Oman Vs Zimbabwe,Oman,Nadeem Khan,3.0,18,28,0,0,0,7,5,0,9.33
+1512726,Oman Vs Zimbabwe,Oman,Wasim Ali,2.0,12,10,0,0,0,2,0,0,5.0
+1512726,Oman Vs Zimbabwe,Oman,J Ramanandi,1.0,6,9,0,0,0,0,1,0,9.0
+1512726,Oman Vs Zimbabwe,Oman,K Sonavale,0.3,3,6,0,0,0,0,1,0,12.0
+1512727,South Africa Vs Canada,Canada,Kaleem Sana,4.0,24,38,0,4,2,5,1,1,9.5
+1512727,South Africa Vs Canada,Canada,D Heyliger,1.0,6,13,0,1,0,3,3,0,13.0
+1512727,South Africa Vs Canada,Canada,Saad Bin Zafar,3.0,18,38,0,2,0,3,5,1,12.67
+1512727,South Africa Vs Canada,Canada,DS Bajwa,4.0,24,40,1,1,1,4,4,0,10.0
+1512727,South Africa Vs Canada,Canada,Jaskaran Singh,4.0,24,49,0,2,0,8,2,5,12.25
+1512727,South Africa Vs Canada,Canada,Ansh Patel,4.0,24,31,3,0,0,8,4,0,7.75
+1512727,South Africa Vs Canada,South Africa,L Ngidi,4.0,24,31,4,0,0,14,7,0,7.75
+1512727,South Africa Vs Canada,South Africa,M Jansen,4.0,24,30,2,7,0,12,2,1,7.5
+1512727,South Africa Vs Canada,South Africa,K Rabada,4.0,24,40,1,3,2,9,6,0,10.0
+1512727,South Africa Vs Canada,South Africa,C Bosch,4.0,24,27,1,1,0,8,1,1,6.75
+1512727,South Africa Vs Canada,South Africa,KA Maharaj,4.0,24,28,0,1,0,6,1,1,7.0
+1512728,Namibia Vs Netherlands,Netherlands,A Dutt,3.0,18,13,1,0,0,6,0,0,4.33
+1512728,Namibia Vs Netherlands,Netherlands,LV van Beek,3.0,18,13,2,1,0,9,1,0,4.33
+1512728,Namibia Vs Netherlands,Netherlands,FJ Klaassen,3.0,18,25,1,2,0,7,2,1,8.33
+1512728,Namibia Vs Netherlands,Netherlands,CN Ackermann,3.0,18,33,0,1,0,6,3,2,11.0
+1512728,Namibia Vs Netherlands,Netherlands,ZB Lion-Cachet,1.0,6,6,0,0,1,3,0,0,6.0
+1512728,Namibia Vs Netherlands,Netherlands,T van der Gugten,2.0,12,21,0,0,0,3,2,1,10.5
+1512728,Namibia Vs Netherlands,Netherlands,BFW de Leede,3.0,18,20,2,2,0,4,0,1,6.67
+1512728,Namibia Vs Netherlands,Netherlands,RE van der Merwe,2.0,12,22,0,0,0,3,1,2,11.0
+1512728,Namibia Vs Netherlands,Namibia,BM Scholtz,4.0,24,27,1,0,0,10,2,1,6.75
+1512728,Namibia Vs Netherlands,Namibia,R Trumpelmann,4.0,24,30,1,1,0,7,2,1,7.5
+1512728,Namibia Vs Netherlands,Namibia,JJ Smit,3.0,18,25,0,0,0,7,2,1,8.33
+1512728,Namibia Vs Netherlands,Namibia,M Heingo,2.0,12,22,0,0,0,5,1,2,11.0
+1512728,Namibia Vs Netherlands,Namibia,WP Myburgh,2.0,12,12,0,0,0,1,0,0,6.0
+1512728,Namibia Vs Netherlands,Namibia,MG Erasmus,1.0,6,11,0,0,0,1,0,1,11.0
+1512728,Namibia Vs Netherlands,Namibia,JN Loftie-Eaton,2.0,12,31,1,0,0,1,1,3,15.5
+1512729,United Arab Emirates Vs New Zealand,New Zealand,MJ Henry,4.0,24,37,2,0,0,8,4,2,9.25
+1512729,United Arab Emirates Vs New Zealand,New Zealand,JA Duffy,2.0,12,16,1,2,0,6,1,1,8.0
+1512729,United Arab Emirates Vs New Zealand,New Zealand,LH Ferguson,4.0,24,35,1,3,0,8,3,1,8.75
+1512729,United Arab Emirates Vs New Zealand,New Zealand,MJ Santner,4.0,24,23,1,0,0,6,1,0,5.75
+1512729,United Arab Emirates Vs New Zealand,New Zealand,R Ravindra,3.0,18,19,0,0,0,7,1,1,6.33
+1512729,United Arab Emirates Vs New Zealand,New Zealand,JDS Neesham,1.0,6,7,0,0,0,2,1,0,7.0
+1512729,United Arab Emirates Vs New Zealand,New Zealand,GD Phillips,2.0,12,30,1,2,1,3,2,2,15.0
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,Haider Ali,4.0,24,27,0,0,0,8,2,1,6.75
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,Muhammad Rohid,3.2,20,51,0,0,0,1,7,2,15.3
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,Junaid Siddique,4.0,24,47,0,1,0,6,4,3,11.75
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,D Parashar,1.0,6,14,0,0,0,0,1,1,14.0
+1512729,United Arab Emirates Vs New Zealand,United Arab Emirates,Muhammad Arfan,3.0,18,36,0,1,0,0,3,1,12.0
+1512730,Pakistan Vs United States of America,United States of America,SN Netravalkar,4.0,24,40,1,0,1,11,0,5,10.0
+1512730,Pakistan Vs United States of America,United States of America,Ehsan Adil,3.0,18,39,0,2,1,4,6,0,13.0
+1512730,Pakistan Vs United States of America,United States of America,SC van Schalkwyk,4.0,24,25,4,0,0,11,3,0,6.25
+1512730,Pakistan Vs United States of America,United States of America,Milind Kumar,1.0,6,16,0,0,0,3,1,2,16.0
+1512730,Pakistan Vs United States of America,United States of America,Mohammad Mohsin,4.0,24,27,1,0,0,11,1,2,6.75
+1512730,Pakistan Vs United States of America,United States of America,Harmeet Singh,4.0,24,41,1,0,0,3,4,1,10.25
+1512730,Pakistan Vs United States of America,Pakistan,Shaheen Shah Afridi,4.0,24,42,1,0,0,8,5,2,10.5
+1512730,Pakistan Vs United States of America,Pakistan,Saim Ayub,1.0,6,11,0,0,0,3,1,1,11.0
+1512730,Pakistan Vs United States of America,Pakistan,Abrar Ahmed,4.0,24,30,1,0,0,8,3,1,7.5
+1512730,Pakistan Vs United States of America,Pakistan,Mohammad Nawaz,3.0,18,21,1,0,0,7,3,0,7.0
+1512730,Pakistan Vs United States of America,Pakistan,Shadab Khan,4.0,24,26,2,0,1,6,0,1,6.5
+1512730,Pakistan Vs United States of America,Pakistan,Usman Tariq,4.0,24,27,3,3,0,9,1,1,6.75
+1512732,Australia Vs Ireland,Ireland,MJ Humphreys,4.0,24,33,1,2,0,8,4,0,8.25
+1512732,Australia Vs Ireland,Ireland,MR Adair,4.0,24,44,2,1,0,9,2,4,11.0
+1512732,Australia Vs Ireland,Ireland,BJ McCarthy,3.0,18,37,0,1,0,3,3,1,12.33
+1512732,Australia Vs Ireland,Ireland,GJ Delany,2.0,12,12,0,0,0,4,1,0,6.0
+1512732,Australia Vs Ireland,Ireland,GH Dockrell,4.0,24,31,1,0,0,7,3,0,7.75
+1512732,Australia Vs Ireland,Ireland,HT Tector,3.0,18,24,1,0,0,3,2,0,8.0
+1512732,Australia Vs Ireland,Australia,XC Bartlett,2.0,12,22,0,0,0,4,2,1,11.0
+1512732,Australia Vs Ireland,Australia,MP Kuhnemann,4.0,24,29,1,0,0,14,1,3,7.25
+1512732,Australia Vs Ireland,Australia,NT Ellis,3.5,23,12,4,0,0,14,1,0,3.13
+1512732,Australia Vs Ireland,Australia,A Zampa,4.0,24,23,4,0,0,12,2,1,5.75
+1512732,Australia Vs Ireland,Australia,C Connolly,3.0,18,26,0,0,0,4,3,0,8.67
+1512733,West Indies Vs England,England,JC Archer,4.0,24,48,1,7,0,8,5,2,12.0
+1512733,West Indies Vs England,England,SM Curran,3.0,18,36,1,0,0,7,1,4,12.0
+1512733,West Indies Vs England,England,WG Jacks,2.0,12,32,0,0,0,3,3,3,16.0
+1512733,West Indies Vs England,England,J Overton,4.0,24,33,2,0,0,11,2,3,8.25
+1512733,West Indies Vs England,England,AU Rashid,4.0,24,16,2,1,0,11,0,0,4.0
+1512733,West Indies Vs England,England,LA Dawson,3.0,18,27,0,2,0,6,2,1,9.0
+1512733,West Indies Vs England,West Indies,AJ Hosein,4.0,24,32,1,0,0,7,5,0,8.0
+1512733,West Indies Vs England,West Indies,JO Holder,2.0,12,34,0,0,0,2,3,3,17.0
+1512733,West Indies Vs England,West Indies,R Shepherd,1.0,6,7,1,1,0,3,1,0,7.0
+1512733,West Indies Vs England,West Indies,S Joseph,4.0,24,30,1,0,0,7,4,0,7.5
+1512733,West Indies Vs England,West Indies,RL Chase,4.0,24,29,2,4,0,9,1,1,7.25
+1512733,West Indies Vs England,West Indies,G Motie,4.0,24,33,3,0,0,6,1,2,8.25
+1512734,Sri Lanka Vs Oman,Oman,Shah Faisal,4.0,24,28,0,0,0,14,3,2,7.0
+1512734,Sri Lanka Vs Oman,Oman,Jay Odedra,1.0,6,14,1,1,0,2,3,0,14.0
+1512734,Sri Lanka Vs Oman,Oman,Wasim Ali,3.0,18,38,0,0,2,4,5,0,12.67
+1512734,Sri Lanka Vs Oman,Oman,Sufyan Mehmood,4.0,24,60,1,0,0,1,8,2,15.0
+1512734,Sri Lanka Vs Oman,Oman,Nadeem Khan,4.0,24,40,0,0,0,4,2,2,10.0
+1512734,Sri Lanka Vs Oman,Oman,J Ramanandi,4.0,24,41,2,1,0,4,2,2,10.25
+1512734,Sri Lanka Vs Oman,Sri Lanka,PVD Chameera,2.0,12,19,2,5,0,6,1,1,9.5
+1512734,Sri Lanka Vs Oman,Sri Lanka,M Theekshana,4.0,24,11,2,0,0,14,0,0,2.75
+1512734,Sri Lanka Vs Oman,Sri Lanka,M Pathirana,3.0,18,11,0,2,0,10,0,0,3.67
+1512734,Sri Lanka Vs Oman,Sri Lanka,DN Wellalage,4.0,24,17,1,0,0,11,1,0,4.25
+1512734,Sri Lanka Vs Oman,Sri Lanka,MD Shanaka,1.0,6,6,0,0,0,2,1,0,6.0
+1512734,Sri Lanka Vs Oman,Sri Lanka,MADI Hemantha,4.0,24,45,1,5,0,7,2,3,11.25
+1512734,Sri Lanka Vs Oman,Sri Lanka,PHKD Mendis,2.0,12,10,1,1,1,5,0,0,5.0
+1512735,Nepal Vs Italy,Italy,BAD Manenti,4.0,24,9,2,1,0,18,0,0,2.25
+1512735,Nepal Vs Italy,Italy,Ali Hasan,3.0,18,34,1,0,0,2,4,1,11.33
+1512735,Nepal Vs Italy,Italy,JT Smuts,4.0,24,22,1,0,0,7,0,1,5.5
+1512735,Nepal Vs Italy,Italy,G Stewart,3.0,18,32,0,0,0,1,2,1,10.67
+1512735,Nepal Vs Italy,Italy,CJPF Kalugamage,4.0,24,18,3,0,0,11,1,0,4.5
+1512735,Nepal Vs Italy,Italy,Jaspreet Singh,1.3,9,8,1,1,0,4,0,0,5.33
+1512735,Nepal Vs Italy,Nepal,Karan KC,2.0,12,21,0,0,0,7,2,2,10.5
+1512735,Nepal Vs Italy,Nepal,DS Airee,3.4,22,24,0,0,0,7,2,0,6.55
+1512735,Nepal Vs Italy,Nepal,LN Rajbanshi,1.0,6,19,0,0,0,0,1,2,19.0
+1512735,Nepal Vs Italy,Nepal,S Lamichhane,3.0,18,31,0,0,0,8,2,3,10.33
+1512735,Nepal Vs Italy,Nepal,NK Yadav,1.0,6,12,0,0,0,2,1,1,12.0
+1512735,Nepal Vs Italy,Nepal,K Bhurtel,2.0,12,15,0,0,0,1,0,1,7.5
+1512736,India Vs Namibia,Namibia,R Trumpelmann,4.0,24,38,0,2,0,6,4,1,9.5
+1512736,India Vs Namibia,Namibia,B Shikongo,3.0,18,41,1,0,0,4,4,3,13.67
+1512736,India Vs Namibia,Namibia,JJ Smit,4.0,24,50,1,0,0,6,4,4,12.5
+1512736,India Vs Namibia,Namibia,M Heingo,1.0,6,18,0,0,0,0,2,1,18.0
+1512736,India Vs Namibia,Namibia,MG Erasmus,4.0,24,20,4,1,0,15,0,2,5.0
+1512736,India Vs Namibia,Namibia,BM Scholtz,4.0,24,41,1,6,0,7,1,3,10.25
+1512736,India Vs Namibia,India,HH Pandya,4.0,24,21,2,0,0,12,1,1,5.25
+1512736,India Vs Namibia,India,Arshdeep Singh,3.0,18,36,1,2,0,4,5,1,12.0
+1512736,India Vs Namibia,India,S Dube,2.2,14,11,1,1,2,7,0,0,4.71
+1512736,India Vs Namibia,India,JJ Bumrah,4.0,24,20,1,1,1,12,2,0,5.0
+1512736,India Vs Namibia,India,CV Varun,2.0,12,7,3,0,0,6,0,0,3.5
+1512736,India Vs Namibia,India,AR Patel,3.0,18,20,2,0,0,11,1,2,6.67
+1512737,Zimbabwe Vs Australia,Australia,BJ Dwarshuis,4.0,24,40,0,1,0,8,6,0,10.0
+1512737,Zimbabwe Vs Australia,Australia,MP Stoinis,2.5,17,17,1,2,0,7,2,0,6.0
+1512737,Zimbabwe Vs Australia,Australia,GJ Maxwell,1.0,6,14,0,0,0,1,3,0,14.0
+1512737,Zimbabwe Vs Australia,Australia,MP Kuhnemann,3.0,18,24,0,0,0,5,3,0,8.0
+1512737,Zimbabwe Vs Australia,Australia,NT Ellis,4.0,24,34,0,1,0,9,3,1,8.5
+1512737,Zimbabwe Vs Australia,Australia,A Zampa,4.0,24,31,0,0,0,6,3,0,7.75
+1512737,Zimbabwe Vs Australia,Australia,C Green,1.1,7,6,1,3,0,3,0,0,5.14
+1512737,Zimbabwe Vs Australia,Zimbabwe,Sikandar Raza,2.0,12,17,0,0,0,3,1,1,8.5
+1512737,Zimbabwe Vs Australia,Zimbabwe,B Muzarabani,4.0,24,17,4,0,0,11,1,0,4.25
+1512737,Zimbabwe Vs Australia,Zimbabwe,B Evans,3.3,21,23,3,1,0,9,3,0,6.57
+1512737,Zimbabwe Vs Australia,Zimbabwe,D Myers,1.0,6,9,0,1,0,2,1,0,9.0
+1512737,Zimbabwe Vs Australia,Zimbabwe,AG Cremer,4.0,24,33,0,0,0,2,2,0,8.25
+1512737,Zimbabwe Vs Australia,Zimbabwe,WP Masakadza,4.0,24,36,1,0,0,6,2,2,9.0
+1512737,Zimbabwe Vs Australia,Zimbabwe,RP Burl,1.0,6,9,1,0,0,1,1,0,9.0
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,Haider Ali,4.0,24,29,0,0,0,8,2,1,7.25
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,Junaid Siddique,4.0,24,35,5,6,0,11,3,1,8.75
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,Muhammad Arfan,4.0,24,33,0,2,0,4,2,1,8.25
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,Muhammad Jawadullah,4.0,24,16,1,1,0,10,0,0,4.0
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,Muhammad Farooq,2.0,12,19,0,0,0,2,3,0,9.5
+1512738,Canada Vs United Arab Emirates,United Arab Emirates,H Kaushik,2.0,12,17,0,0,0,3,1,1,8.5
+1512738,Canada Vs United Arab Emirates,Canada,Kaleem Sana,4.0,24,29,1,0,1,7,3,0,7.25
+1512738,Canada Vs United Arab Emirates,Canada,D Heyliger,4.0,24,33,0,1,0,11,2,2,8.25
+1512738,Canada Vs United Arab Emirates,Canada,Jaskaran Singh,3.4,22,45,1,3,0,9,4,3,12.27
+1512738,Canada Vs United Arab Emirates,Canada,Saad Bin Zafar,4.0,24,14,3,0,0,12,0,0,3.5
+1512738,Canada Vs United Arab Emirates,Canada,Ansh Patel,3.0,18,25,0,1,0,8,1,2,8.33
+1512738,Canada Vs United Arab Emirates,Canada,DS Bajwa,1.0,6,4,0,0,0,5,1,0,4.0
+1512739,United States of America Vs Netherlands,Netherlands,A Dutt,2.0,12,24,0,0,0,2,0,2,12.0
+1512739,United States of America Vs Netherlands,Netherlands,LV van Beek,4.0,24,28,1,2,0,8,1,1,7.0
+1512739,United States of America Vs Netherlands,Netherlands,K Klein,4.0,24,35,1,0,0,9,3,2,8.75
+1512739,United States of America Vs Netherlands,Netherlands,FJ Klaassen,3.0,18,32,1,0,0,7,3,2,10.67
+1512739,United States of America Vs Netherlands,Netherlands,RE van der Merwe,3.0,18,36,0,1,0,0,2,1,12.0
+1512739,United States of America Vs Netherlands,Netherlands,BFW de Leede,4.0,24,37,3,0,0,6,3,1,9.25
+1512739,United States of America Vs Netherlands,United States of America,Ali Khan,2.0,12,18,0,6,0,6,1,0,9.0
+1512739,United States of America Vs Netherlands,United States of America,NP Kenjige,3.0,18,20,1,1,0,7,1,1,6.67
+1512739,United States of America Vs Netherlands,United States of America,Harmeet Singh,4.0,24,21,4,0,0,10,1,0,5.25
+1512739,United States of America Vs Netherlands,United States of America,SC van Schalkwyk,2.5,17,21,3,1,0,7,1,1,7.41
+1512739,United States of America Vs Netherlands,United States of America,Mohammad Mohsin,3.0,18,19,2,0,0,5,1,0,6.33
+1512739,United States of America Vs Netherlands,United States of America,Shubham Ranjane,1.0,6,4,0,0,0,2,0,0,4.0
+1512740,Ireland Vs Oman,Oman,Shakeel Ahmed,4.0,24,33,3,0,0,9,5,0,8.25
+1512740,Ireland Vs Oman,Oman,Shah Faisal,2.0,12,32,1,0,0,2,5,1,16.0
+1512740,Ireland Vs Oman,Oman,Nadeem Khan,4.0,24,34,0,0,1,10,3,2,8.5
+1512740,Ireland Vs Oman,Oman,Aamir Kaleem,4.0,24,29,1,1,0,4,2,0,7.25
+1512740,Ireland Vs Oman,Oman,Sufyan Mehmood,2.0,12,35,0,0,0,1,2,3,17.5
+1512740,Ireland Vs Oman,Oman,J Ramanandi,2.0,12,39,0,2,0,0,1,4,19.5
+1512740,Ireland Vs Oman,Oman,Mohammad Nadeem,2.0,12,32,0,0,0,3,3,3,16.0
+1512740,Ireland Vs Oman,Ireland,MJ Humphreys,4.0,24,27,2,1,0,9,3,0,6.75
+1512740,Ireland Vs Oman,Ireland,MR Adair,3.0,18,36,0,1,0,4,5,1,12.0
+1512740,Ireland Vs Oman,Ireland,BJ McCarthy,3.0,18,32,2,5,0,8,4,1,10.67
+1512740,Ireland Vs Oman,Ireland,GJ Delany,2.0,12,13,0,0,0,7,1,1,6.5
+1512740,Ireland Vs Oman,Ireland,J Little,4.0,24,16,3,1,0,13,1,0,4.0
+1512740,Ireland Vs Oman,Ireland,HT Tector,1.0,6,9,0,0,0,0,1,0,9.0
+1512740,Ireland Vs Oman,Ireland,GH Dockrell,1.0,6,6,1,0,0,2,0,0,6.0
+1512741,Scotland Vs England,England,JC Archer,4.0,24,24,2,2,0,13,2,1,6.0
+1512741,Scotland Vs England,England,J Overton,4.0,24,23,1,0,0,10,3,0,5.75
+1512741,Scotland Vs England,England,SM Curran,3.4,22,33,1,1,0,7,4,1,9.0
+1512741,Scotland Vs England,England,AU Rashid,4.0,24,36,3,1,0,9,3,2,9.0
+1512741,Scotland Vs England,England,LA Dawson,4.0,24,34,2,1,0,7,3,1,8.5
+1512741,Scotland Vs England,Scotland,BJ McMullen,3.0,18,23,1,0,0,9,2,1,7.67
+1512741,Scotland Vs England,Scotland,BJ Currie,3.0,18,21,1,5,0,7,1,0,7.0
+1512741,Scotland Vs England,Scotland,BTJ Wheal,3.2,20,23,1,1,0,10,1,1,6.9
+1512741,Scotland Vs England,Scotland,MA Leask,4.0,24,33,1,0,0,4,2,1,8.25
+1512741,Scotland Vs England,Scotland,MRJ Watt,3.0,18,43,0,1,0,3,2,4,14.33
+1512741,Scotland Vs England,Scotland,O Davidson,2.0,12,12,1,0,0,4,0,0,6.0
+1512742,New Zealand Vs South Africa,South Africa,L Ngidi,4.0,24,34,1,0,0,8,4,1,8.5
+1512742,New Zealand Vs South Africa,South Africa,K Rabada,4.0,24,27,0,0,0,10,4,0,6.75
+1512742,New Zealand Vs South Africa,South Africa,M Jansen,4.0,24,40,4,0,0,8,3,3,10.0
+1512742,New Zealand Vs South Africa,South Africa,KA Maharaj,3.0,18,24,1,0,0,6,2,1,8.0
+1512742,New Zealand Vs South Africa,South Africa,C Bosch,4.0,24,34,1,0,0,8,5,0,8.5
+1512742,New Zealand Vs South Africa,South Africa,AK Markram,1.0,6,15,0,0,0,1,0,2,15.0
+1512742,New Zealand Vs South Africa,New Zealand,MJ Henry,4.0,24,38,0,0,0,8,4,1,9.5
+1512742,New Zealand Vs South Africa,New Zealand,LH Ferguson,3.1,19,33,1,2,0,7,3,2,10.42
+1512742,New Zealand Vs South Africa,New Zealand,JA Duffy,3.0,18,50,0,2,0,4,6,3,16.67
+1512742,New Zealand Vs South Africa,New Zealand,MJ Santner,4.0,24,33,0,2,0,3,0,1,8.25
+1512742,New Zealand Vs South Africa,New Zealand,JDS Neesham,2.0,12,15,1,0,0,3,2,0,7.5
+1512742,New Zealand Vs South Africa,New Zealand,R Ravindra,1.0,6,9,1,0,0,2,0,1,9.0
+1512743,Nepal Vs West Indies,West Indies,AJ Hosein,4.0,24,30,1,0,0,9,3,1,7.5
+1512743,Nepal Vs West Indies,West Indies,MW Forde,4.0,24,10,1,1,0,18,1,0,2.5
+1512743,Nepal Vs West Indies,West Indies,JO Holder,4.0,24,27,4,1,1,10,3,0,6.75
+1512743,Nepal Vs West Indies,West Indies,S Joseph,4.0,24,38,1,0,0,10,4,2,9.5
+1512743,Nepal Vs West Indies,West Indies,G Motie,2.0,12,17,0,0,0,4,1,1,8.5
+1512743,Nepal Vs West Indies,West Indies,RL Chase,2.0,12,10,1,1,0,4,0,0,5.0
+1512743,Nepal Vs West Indies,Nepal,Karan KC,2.0,12,12,0,0,0,6,2,0,6.0
+1512743,Nepal Vs West Indies,Nepal,Sompal Kami,2.0,12,23,0,1,1,5,4,0,11.5
+1512743,Nepal Vs West Indies,Nepal,NK Yadav,3.0,18,24,1,2,0,8,2,1,8.0
+1512743,Nepal Vs West Indies,Nepal,S Lamichhane,3.0,18,38,0,0,0,4,2,3,12.67
+1512743,Nepal Vs West Indies,Nepal,DS Airee,3.2,20,19,0,0,0,8,2,0,5.7
+1512743,Nepal Vs West Indies,Nepal,K Bhurtel,2.0,12,18,0,1,0,3,1,1,9.0
+1512744,United States of America Vs Namibia,Namibia,R Trumpelmann,4.0,24,52,0,3,1,6,3,4,13.0
+1512744,United States of America Vs Namibia,Namibia,JJ Smit,3.0,18,43,0,0,0,3,3,3,14.33
+1512744,United States of America Vs Namibia,Namibia,M Heingo,1.0,6,12,0,0,0,3,1,1,12.0
+1512744,United States of America Vs Namibia,Namibia,BM Scholtz,4.0,24,35,0,0,0,6,2,2,8.75
+1512744,United States of America Vs Namibia,Namibia,WP Myburgh,4.0,24,22,2,0,0,5,1,0,5.5
+1512744,United States of America Vs Namibia,Namibia,MG Erasmus,3.0,18,27,2,0,0,5,3,1,9.0
+1512744,United States of America Vs Namibia,Namibia,JN Loftie-Eaton,1.0,6,5,0,0,0,2,0,0,5.0
+1512744,United States of America Vs Namibia,United States of America,Ali Khan,4.0,24,43,1,5,0,7,5,1,10.75
+1512744,United States of America Vs Namibia,United States of America,Milind Kumar,3.0,18,27,0,0,0,5,4,0,9.0
+1512744,United States of America Vs Namibia,United States of America,SN Netravalkar,4.0,24,27,1,0,0,5,1,1,6.75
+1512744,United States of America Vs Namibia,United States of America,SC van Schalkwyk,4.0,24,30,2,0,0,8,0,2,7.5
+1512744,United States of America Vs Namibia,United States of America,Mohammad Mohsin,1.0,6,10,0,0,0,2,2,0,10.0
+1512744,United States of America Vs Namibia,United States of America,Harmeet Singh,3.0,18,25,0,0,0,3,1,1,8.33
+1512744,United States of America Vs Namibia,United States of America,Shubham Ranjane,1.0,6,6,1,0,0,2,0,0,6.0
+1512745,India Vs Pakistan,Pakistan,Agha Salman,2.0,12,10,1,0,0,6,1,0,5.0
+1512745,India Vs Pakistan,Pakistan,Shaheen Shah Afridi,2.0,12,31,1,0,0,3,4,2,15.5
+1512745,India Vs Pakistan,Pakistan,Saim Ayub,4.0,24,25,3,0,0,11,4,0,6.25
+1512745,India Vs Pakistan,Pakistan,Abrar Ahmed,3.0,18,38,0,0,0,5,5,2,12.67
+1512745,India Vs Pakistan,Pakistan,Shadab Khan,1.0,6,17,0,0,0,0,1,1,17.0
+1512745,India Vs Pakistan,Pakistan,Mohammad Nawaz,4.0,24,28,0,0,0,7,2,1,7.0
+1512745,India Vs Pakistan,Pakistan,Usman Tariq,4.0,24,24,1,1,0,9,2,0,6.0
+1512745,India Vs Pakistan,India,HH Pandya,3.0,18,16,2,1,0,13,0,2,5.33
+1512745,India Vs Pakistan,India,JJ Bumrah,2.0,12,17,2,1,0,5,1,1,8.5
+1512745,India Vs Pakistan,India,AR Patel,4.0,24,29,2,0,0,13,6,0,7.25
+1512745,India Vs Pakistan,India,CV Varun,3.0,18,17,2,0,0,8,1,0,5.67
+1512745,India Vs Pakistan,India,Kuldeep Yadav,3.0,18,14,1,1,0,7,1,0,4.67
+1512745,India Vs Pakistan,India,Tilak Varma,2.0,12,11,1,0,0,5,1,0,5.5
+1512745,India Vs Pakistan,India,RK Singh,1.0,6,9,0,0,0,3,2,0,9.0
+1512747,England Vs Italy,Italy,JT Smuts,3.0,18,24,1,0,0,5,2,1,8.0
+1512747,England Vs Italy,Italy,Ali Hasan,4.0,24,37,1,3,0,7,2,2,9.25
+1512747,England Vs Italy,Italy,G Stewart,4.0,24,51,2,4,0,7,3,4,12.75
+1512747,England Vs Italy,Italy,CJPF Kalugamage,4.0,24,41,2,1,0,6,2,3,10.25
+1512747,England Vs Italy,Italy,BAD Manenti,4.0,24,37,1,0,0,6,2,2,9.25
+1512747,England Vs Italy,Italy,Jaspreet Singh,1.0,6,10,0,0,0,0,1,0,10.0
+1512747,England Vs Italy,England,JC Archer,4.0,24,35,2,0,0,14,5,2,8.75
+1512747,England Vs Italy,England,J Overton,4.0,24,18,3,1,0,18,2,1,4.5
+1512747,England Vs Italy,England,WG Jacks,2.0,12,34,1,0,0,3,5,2,17.0
+1512747,England Vs Italy,England,AU Rashid,4.0,24,43,1,0,0,7,0,5,10.75
+1512747,England Vs Italy,England,LA Dawson,3.0,18,25,0,0,0,4,2,1,8.33
+1512747,England Vs Italy,England,SM Curran,3.0,18,22,3,2,0,8,0,2,7.33
+1512748,Australia Vs Sri Lanka,Sri Lanka,PVD Chameera,4.0,24,36,2,0,1,9,4,1,9.0
+1512748,Australia Vs Sri Lanka,Sri Lanka,M Theekshana,4.0,24,37,1,0,0,12,8,0,9.25
+1512748,Australia Vs Sri Lanka,Sri Lanka,M Pathirana,0.4,4,3,0,1,0,2,0,0,4.5
+1512748,Australia Vs Sri Lanka,Sri Lanka,MD Shanaka,1.2,8,16,0,0,0,3,2,1,12.0
+1512748,Australia Vs Sri Lanka,Sri Lanka,MADI Hemantha,4.0,24,37,3,0,0,9,3,2,9.25
+1512748,Australia Vs Sri Lanka,Sri Lanka,DN Wellalage,4.0,24,33,1,3,0,5,2,1,8.25
+1512748,Australia Vs Sri Lanka,Sri Lanka,PHKD Mendis,2.0,12,19,1,0,0,3,1,1,9.5
+1512748,Australia Vs Sri Lanka,Australia,XC Bartlett,2.0,12,22,0,1,0,5,3,1,11.0
+1512748,Australia Vs Sri Lanka,Australia,MP Stoinis,4.0,24,46,2,1,0,9,8,1,11.5
+1512748,Australia Vs Sri Lanka,Australia,NT Ellis,3.0,18,32,0,2,0,4,0,3,10.67
+1512748,Australia Vs Sri Lanka,Australia,C Connolly,3.0,18,27,0,0,0,6,3,1,9.0
+1512748,Australia Vs Sri Lanka,Australia,A Zampa,4.0,24,41,0,0,0,6,6,0,10.25
+1512748,Australia Vs Sri Lanka,Australia,GJ Maxwell,2.0,12,16,0,0,0,3,2,0,8.0
+1512749,Canada Vs New Zealand,New Zealand,MJ Henry,4.0,24,28,1,2,0,11,4,0,7.0
+1512749,Canada Vs New Zealand,New Zealand,JA Duffy,4.0,24,25,1,0,0,10,2,1,6.25
+1512749,Canada Vs New Zealand,New Zealand,KA Jamieson,4.0,24,41,1,1,0,8,4,2,10.25
+1512749,Canada Vs New Zealand,New Zealand,JDS Neesham,4.0,24,38,1,0,0,9,4,2,9.5
+1512749,Canada Vs New Zealand,New Zealand,CE McConchie,3.0,18,34,0,0,0,1,1,3,11.33
+1512749,Canada Vs New Zealand,New Zealand,GD Phillips,1.0,6,6,0,0,0,0,0,0,6.0
+1512749,Canada Vs New Zealand,Canada,Jaskaran Singh,2.1,13,31,0,4,1,4,2,1,14.31
+1512749,Canada Vs New Zealand,Canada,D Heyliger,4.0,24,42,1,3,0,7,5,1,10.5
+1512749,Canada Vs New Zealand,Canada,Saad Bin Zafar,3.0,18,29,1,1,0,6,2,2,9.67
+1512749,Canada Vs New Zealand,Canada,DS Bajwa,2.0,12,26,0,2,1,2,2,1,13.0
+1512749,Canada Vs New Zealand,Canada,Ansh Patel,2.0,12,24,0,0,0,3,0,3,12.0
+1512749,Canada Vs New Zealand,Canada,Shivam Sharma,2.0,12,23,0,1,0,2,0,2,11.5
+1512751,Scotland Vs Nepal,Nepal,DS Airee,3.0,18,23,0,0,0,9,3,1,7.67
+1512751,Scotland Vs Nepal,Nepal,Sompal Kami,4.0,24,25,3,1,0,9,3,0,6.25
+1512751,Scotland Vs Nepal,Nepal,NK Yadav,4.0,24,34,2,2,0,3,3,1,8.5
+1512751,Scotland Vs Nepal,Nepal,S Lamichhane,3.0,18,29,0,0,0,5,2,2,9.67
+1512751,Scotland Vs Nepal,Nepal,RK Paudel,2.0,12,12,1,0,0,4,1,0,6.0
+1512751,Scotland Vs Nepal,Nepal,K Bhurtel,4.0,24,37,1,0,0,5,2,2,9.25
+1512751,Scotland Vs Nepal,Scotland,BJ McMullen,1.0,6,5,0,0,0,2,0,0,5.0
+1512751,Scotland Vs Nepal,Scotland,BJ Currie,4.0,24,33,0,1,0,8,2,2,8.25
+1512751,Scotland Vs Nepal,Scotland,MRJ Watt,3.0,18,35,0,0,0,3,1,3,11.67
+1512751,Scotland Vs Nepal,Scotland,BTJ Wheal,3.2,20,34,0,0,0,8,2,3,10.2
+1512751,Scotland Vs Nepal,Scotland,O Davidson,4.0,24,31,0,1,0,5,1,1,7.75
+1512751,Scotland Vs Nepal,Scotland,MA Leask,4.0,24,30,3,0,0,8,1,2,7.5
+1512752,United Arab Emirates Vs South Africa,South Africa,K Rabada,4.0,24,30,0,0,0,11,4,1,7.5
+1512752,United Arab Emirates Vs South Africa,South Africa,KT Maphaka,4.0,24,30,0,8,0,8,2,0,7.5
+1512752,United Arab Emirates Vs South Africa,South Africa,A Nortje,4.0,24,28,2,0,0,7,2,1,7.0
+1512752,United Arab Emirates Vs South Africa,South Africa,GF Linde,4.0,24,17,1,0,0,10,1,0,4.25
+1512752,United Arab Emirates Vs South Africa,South Africa,C Bosch,4.0,24,12,3,0,0,15,1,0,3.0
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,D Parashar,2.0,12,8,0,0,0,7,1,0,4.0
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Junaid Siddique,2.2,14,23,0,0,0,6,5,0,9.86
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Haider Ali,3.0,18,33,1,0,0,5,3,2,11.0
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Muhammad Jawadullah,2.0,12,20,1,0,0,6,3,1,10.0
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Muhammad Arfan,2.0,12,16,1,2,0,4,0,1,8.0
+1512752,United Arab Emirates Vs South Africa,United Arab Emirates,Muhammad Farooq,2.0,12,19,1,0,0,3,0,2,9.5
+1512753,Pakistan Vs Namibia,Namibia,JJ Smit,3.0,18,28,0,0,0,6,3,1,9.33
+1512753,Pakistan Vs Namibia,Namibia,MG Erasmus,3.0,18,25,1,1,0,8,1,2,8.33
+1512753,Pakistan Vs Namibia,Namibia,R Trumpelmann,4.0,24,36,0,1,0,8,6,0,9.0
+1512753,Pakistan Vs Namibia,Namibia,JT Brassell,4.0,24,48,2,0,0,7,6,2,12.0
+1512753,Pakistan Vs Namibia,Namibia,WP Myburgh,2.0,12,27,0,1,0,3,0,3,13.5
+1512753,Pakistan Vs Namibia,Namibia,BM Scholtz,4.0,24,33,0,1,0,3,2,1,8.25
+1512753,Pakistan Vs Namibia,Pakistan,Faheem Ashraf,2.0,12,16,0,0,0,4,1,1,8.0
+1512753,Pakistan Vs Namibia,Pakistan,Salman Mirza,2.0,12,11,1,1,0,7,2,0,5.5
+1512753,Pakistan Vs Namibia,Pakistan,Saim Ayub,2.0,12,10,0,0,0,7,2,0,5.0
+1512753,Pakistan Vs Namibia,Pakistan,Mohammad Nawaz,4.0,24,22,1,2,0,13,1,1,5.5
+1512753,Pakistan Vs Namibia,Pakistan,Shadab Khan,4.0,24,19,3,1,0,11,1,0,4.75
+1512753,Pakistan Vs Namibia,Pakistan,Usman Tariq,3.3,21,16,4,0,0,12,0,0,4.57
+1512754,India Vs Netherlands,Netherlands,A Dutt,4.0,24,19,2,0,0,16,3,0,4.75
+1512754,India Vs Netherlands,Netherlands,LV van Beek,4.0,24,56,3,2,0,5,3,5,14.0
+1512754,India Vs Netherlands,Netherlands,CN Ackermann,3.0,18,36,0,1,0,5,2,3,12.0
+1512754,India Vs Netherlands,Netherlands,K Klein,4.0,24,38,1,2,0,6,2,2,9.5
+1512754,India Vs Netherlands,Netherlands,BFW de Leede,4.0,24,28,0,2,0,6,1,1,7.0
+1512754,India Vs Netherlands,Netherlands,RE van der Merwe,1.0,6,15,0,0,0,1,0,2,15.0
+1512754,India Vs Netherlands,India,Arshdeep Singh,3.0,18,22,0,0,0,7,4,0,7.33
+1512754,India Vs Netherlands,India,JJ Bumrah,3.0,18,17,1,1,0,11,3,0,5.67
+1512754,India Vs Netherlands,India,Washington Sundar,4.0,24,36,0,0,0,3,3,1,9.0
+1512754,India Vs Netherlands,India,CV Varun,3.0,18,14,3,1,0,9,1,0,4.67
+1512754,India Vs Netherlands,India,HH Pandya,3.0,18,40,1,1,0,2,4,2,13.33
+1512754,India Vs Netherlands,India,Abhishek Sharma,1.0,6,10,0,0,0,1,0,1,10.0
+1512754,India Vs Netherlands,India,S Dube,3.0,18,35,2,1,0,5,4,1,11.67
+1512755,West Indies Vs Italy,Italy,JT Smuts,4.0,24,27,0,0,0,6,1,1,6.75
+1512755,West Indies Vs Italy,Italy,Ali Hasan,3.0,18,24,1,1,0,9,2,1,8.0
+1512755,West Indies Vs Italy,Italy,TJ Draca,2.0,12,22,1,1,0,5,4,0,11.0
+1512755,West Indies Vs Italy,Italy,G Stewart,3.0,18,30,0,1,0,2,4,0,10.0
+1512755,West Indies Vs Italy,Italy,BAD Manenti,4.0,24,37,2,0,0,9,2,3,9.25
+1512755,West Indies Vs Italy,Italy,CJPF Kalugamage,4.0,24,25,2,0,0,9,0,2,6.25
+1512755,West Indies Vs Italy,West Indies,AJ Hosein,3.0,18,25,1,0,0,7,1,2,8.33
+1512755,West Indies Vs Italy,West Indies,MW Forde,4.0,24,19,3,6,0,16,1,0,4.75
+1512755,West Indies Vs Italy,West Indies,JO Holder,3.0,18,19,0,1,0,10,0,2,6.33
+1512755,West Indies Vs Italy,West Indies,G Motie,4.0,24,24,2,1,0,7,0,1,6.0
+1512755,West Indies Vs Italy,West Indies,S Joseph,4.0,24,30,4,1,0,11,5,0,7.5
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,Sikandar Raza,4.0,24,36,0,0,1,3,1,1,9.0
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,B Muzarabani,4.0,24,38,2,0,0,8,7,0,9.5
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,WP Masakadza,3.0,18,23,0,1,0,5,2,0,7.67
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,B Evans,3.0,18,35,2,0,0,5,6,1,11.67
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,AG Cremer,4.0,24,27,2,1,0,9,2,0,6.75
+1512756,Sri Lanka Vs Zimbabwe,Zimbabwe,RP Burl,2.0,12,16,1,2,0,4,1,0,8.0
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,D Madushanka,3.0,18,20,0,1,0,5,1,1,6.67
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,PM Liyanagamage,2.0,12,23,0,2,0,5,4,0,11.5
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,M Theekshana,3.3,21,47,0,0,0,7,6,3,13.43
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,MD Shanaka,3.0,18,26,1,1,0,3,3,0,8.67
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,MADI Hemantha,4.0,24,36,2,1,0,6,2,2,9.0
+1512756,Sri Lanka Vs Zimbabwe,Sri Lanka,DN Wellalage,4.0,24,27,1,0,0,7,1,1,6.75
+1512758,Oman Vs Australia,Australia,XC Bartlett,4.0,24,27,2,1,0,13,5,0,6.75
+1512758,Oman Vs Australia,Australia,MP Stoinis,2.0,12,16,1,0,0,3,2,0,8.0
+1512758,Oman Vs Australia,Australia,NT Ellis,2.0,12,14,1,5,0,5,1,0,7.0
+1512758,Oman Vs Australia,Australia,C Green,2.0,12,11,0,0,0,6,0,1,5.5
+1512758,Oman Vs Australia,Australia,A Zampa,3.2,20,21,4,0,0,8,3,0,6.3
+1512758,Oman Vs Australia,Australia,GJ Maxwell,3.0,18,13,2,0,0,9,1,0,4.33
+1512758,Oman Vs Australia,Oman,Shafiq Jan,2.0,12,30,0,0,0,3,5,1,15.0
+1512758,Oman Vs Australia,Oman,Jay Odedra,2.0,12,21,0,0,0,2,2,1,10.5
+1512758,Oman Vs Australia,Oman,Shakeel Ahmed,4.0,24,29,1,0,0,9,3,1,7.25
+1512758,Oman Vs Australia,Oman,Wasim Ali,1.0,6,18,0,0,0,2,3,1,18.0
+1512758,Oman Vs Australia,Oman,J Ramanandi,0.4,4,10,0,0,0,0,2,0,15.0
+1512760,England Vs Sri Lanka,Sri Lanka,D Madushanka,4.0,24,25,2,0,0,12,4,0,6.25
+1512760,England Vs Sri Lanka,Sri Lanka,DN Wellalage,4.0,24,26,3,0,0,11,2,1,6.5
+1512760,England Vs Sri Lanka,Sri Lanka,M Theekshana,4.0,24,21,2,2,0,9,1,0,5.25
+1512760,England Vs Sri Lanka,Sri Lanka,MADI Hemantha,4.0,24,38,0,0,0,4,2,2,9.5
+1512760,England Vs Sri Lanka,Sri Lanka,PVD Chameera,4.0,24,34,1,1,0,7,2,2,8.5
+1512760,England Vs Sri Lanka,England,JC Archer,3.0,18,20,2,1,0,11,4,0,6.67
+1512760,England Vs Sri Lanka,England,WG Jacks,4.0,24,22,3,0,0,16,3,1,5.5
+1512760,England Vs Sri Lanka,England,LA Dawson,4.0,24,27,2,0,0,9,2,1,6.75
+1512760,England Vs Sri Lanka,England,AU Rashid,3.4,22,13,2,1,0,13,0,0,3.55
+1512760,England Vs Sri Lanka,England,J Overton,2.0,12,13,1,0,0,5,0,1,6.5
+1512761,South Africa Vs India,India,Arshdeep Singh,4.0,24,28,2,1,0,9,3,1,7.0
+1512761,South Africa Vs India,India,JJ Bumrah,4.0,24,15,3,0,0,12,1,0,3.75
+1512761,South Africa Vs India,India,CV Varun,4.0,24,47,1,3,0,7,4,3,11.75
+1512761,South Africa Vs India,India,Washington Sundar,2.0,12,17,0,0,0,1,2,0,8.5
+1512761,South Africa Vs India,India,HH Pandya,4.0,24,45,0,0,1,6,2,3,11.25
+1512761,South Africa Vs India,India,S Dube,2.0,12,32,1,2,1,3,1,3,16.0
+1512761,South Africa Vs India,South Africa,AK Markram,1.0,6,5,1,0,0,4,1,0,5.0
+1512761,South Africa Vs India,South Africa,M Jansen,3.5,23,22,4,0,0,11,2,1,5.74
+1512761,South Africa Vs India,South Africa,K Rabada,4.0,24,32,0,0,0,13,2,3,8.0
+1512761,South Africa Vs India,South Africa,L Ngidi,4.0,24,15,0,1,0,11,0,0,3.75
+1512761,South Africa Vs India,South Africa,KA Maharaj,3.0,18,24,3,1,0,5,0,2,8.0
+1512761,South Africa Vs India,South Africa,C Bosch,3.0,18,12,2,2,0,10,0,0,4.0
+1512762,West Indies Vs Zimbabwe,Zimbabwe,R Ngarava,4.0,24,47,2,1,0,7,4,4,11.75
+1512762,West Indies Vs Zimbabwe,Zimbabwe,B Muzarabani,4.0,24,42,2,2,0,9,3,3,10.5
+1512762,West Indies Vs Zimbabwe,Zimbabwe,B Evans,4.0,24,46,1,3,0,6,3,3,11.5
+1512762,West Indies Vs Zimbabwe,Zimbabwe,AG Cremer,4.0,24,38,1,0,0,6,1,3,9.5
+1512762,West Indies Vs Zimbabwe,Zimbabwe,Sikandar Raza,3.0,18,52,0,2,1,4,3,5,17.33
+1512762,West Indies Vs Zimbabwe,Zimbabwe,D Myers,1.0,6,19,0,2,0,0,2,1,19.0
+1512762,West Indies Vs Zimbabwe,West Indies,AJ Hosein,4.0,24,28,3,0,0,17,2,3,7.0
+1512762,West Indies Vs Zimbabwe,West Indies,MW Forde,3.4,22,27,2,3,0,11,3,1,7.36
+1512762,West Indies Vs Zimbabwe,West Indies,G Motie,4.0,24,28,4,0,0,12,2,2,7.0
+1512762,West Indies Vs Zimbabwe,West Indies,S Joseph,3.0,18,35,0,1,0,5,1,4,11.67
+1512762,West Indies Vs Zimbabwe,West Indies,JO Holder,3.0,18,25,1,1,0,10,2,2,8.33
+1512763,Pakistan Vs England,England,JC Archer,4.0,24,32,2,0,0,10,6,0,8.0
+1512763,Pakistan Vs England,England,J Overton,3.0,18,26,2,1,0,8,3,1,8.67
+1512763,Pakistan Vs England,England,LA Dawson,4.0,24,24,3,1,0,12,3,0,6.0
+1512763,Pakistan Vs England,England,SM Curran,3.0,18,24,0,0,0,3,2,0,8.0
+1512763,Pakistan Vs England,England,AU Rashid,4.0,24,31,1,1,1,11,1,2,7.75
+1512763,Pakistan Vs England,England,WG Jacks,2.0,12,27,0,0,0,2,2,2,13.5
+1512763,Pakistan Vs England,Pakistan,Shaheen Shah Afridi,4.0,24,30,4,0,0,10,3,1,7.5
+1512763,Pakistan Vs England,Pakistan,Salman Mirza,3.1,19,26,0,2,0,12,2,2,8.21
+1512763,Pakistan Vs England,Pakistan,Saim Ayub,2.0,12,21,0,0,0,1,3,0,10.5
+1512763,Pakistan Vs England,Pakistan,Mohammad Nawaz,3.0,18,26,2,0,0,6,2,1,8.67
+1512763,Pakistan Vs England,Pakistan,Shadab Khan,3.0,18,31,0,1,0,4,3,1,10.33
+1512763,Pakistan Vs England,Pakistan,Usman Tariq,4.0,24,31,2,0,0,5,1,1,7.75
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,D Madushanka,3.0,18,34,0,3,0,5,2,2,11.33
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,DN Wellalage,4.0,24,27,1,0,0,9,4,0,6.75
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,M Theekshana,4.0,24,30,3,2,0,11,1,2,7.5
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,PVD Chameera,4.0,24,38,3,0,0,11,3,3,9.5
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,MADI Hemantha,2.0,12,22,0,0,0,3,2,1,11.0
+1512764,New Zealand Vs Sri Lanka,Sri Lanka,KIC Asalanka,3.0,18,16,0,0,0,5,1,0,5.33
+1512764,New Zealand Vs Sri Lanka,New Zealand,MJ Henry,2.0,12,3,2,0,0,10,0,0,1.5
+1512764,New Zealand Vs Sri Lanka,New Zealand,CE McConchie,3.0,18,20,0,1,0,8,3,0,6.67
+1512764,New Zealand Vs Sri Lanka,New Zealand,MJ Santner,4.0,24,19,1,0,0,11,1,0,4.75
+1512764,New Zealand Vs Sri Lanka,New Zealand,LH Ferguson,1.0,6,2,0,0,0,3,0,0,2.0
+1512764,New Zealand Vs Sri Lanka,New Zealand,IS Sodhi,2.0,12,13,0,0,0,2,1,0,6.5
+1512764,New Zealand Vs Sri Lanka,New Zealand,R Ravindra,4.0,24,27,4,4,0,11,3,0,6.75
+1512764,New Zealand Vs Sri Lanka,New Zealand,GD Phillips,4.0,24,21,1,0,0,8,0,1,5.25
+1512765,West Indies Vs South Africa,South Africa,KA Maharaj,4.0,24,43,0,0,0,7,2,4,10.75
+1512765,West Indies Vs South Africa,South Africa,M Jansen,4.0,24,50,0,1,0,12,7,3,12.5
+1512765,West Indies Vs South Africa,South Africa,K Rabada,4.0,24,22,2,1,0,11,0,1,5.5
+1512765,West Indies Vs South Africa,South Africa,L Ngidi,4.0,24,30,3,0,0,12,4,1,7.5
+1512765,West Indies Vs South Africa,South Africa,C Bosch,4.0,24,31,2,0,0,11,2,2,7.75
+1512765,West Indies Vs South Africa,West Indies,MW Forde,3.0,18,30,0,0,0,6,4,1,10.0
+1512765,West Indies Vs South Africa,West Indies,R Shepherd,2.0,12,22,0,1,1,5,2,1,11.0
+1512765,West Indies Vs South Africa,West Indies,JO Holder,3.1,19,31,0,1,0,4,4,0,9.79
+1512765,West Indies Vs South Africa,West Indies,S Joseph,2.0,12,24,0,0,0,4,2,2,12.0
+1512765,West Indies Vs South Africa,West Indies,G Motie,2.0,12,24,0,0,0,1,2,1,12.0
+1512765,West Indies Vs South Africa,West Indies,RL Chase,4.0,24,46,1,0,0,6,1,5,11.5
+1512766,India Vs Zimbabwe,Zimbabwe,R Ngarava,4.0,24,62,1,1,0,4,4,5,15.5
+1512766,India Vs Zimbabwe,Zimbabwe,B Muzarabani,4.0,24,43,1,0,0,5,2,3,10.75
+1512766,India Vs Zimbabwe,Zimbabwe,TT Maposa,2.0,12,40,1,3,1,2,5,2,20.0
+1512766,India Vs Zimbabwe,Zimbabwe,B Evans,4.0,24,52,0,2,0,7,3,4,13.0
+1512766,India Vs Zimbabwe,Zimbabwe,Sikandar Raza,3.0,18,29,1,0,0,4,3,1,9.67
+1512766,India Vs Zimbabwe,Zimbabwe,BJ Bennett,2.0,12,16,0,0,0,1,0,1,8.0
+1512766,India Vs Zimbabwe,Zimbabwe,RP Burl,1.0,6,10,0,1,0,2,0,1,10.0
+1512766,India Vs Zimbabwe,India,Arshdeep Singh,4.0,24,24,3,1,0,12,3,0,6.0
+1512766,India Vs Zimbabwe,India,HH Pandya,3.0,18,21,0,0,0,8,1,1,7.0
+1512766,India Vs Zimbabwe,India,JJ Bumrah,3.0,18,21,0,0,0,8,2,1,7.0
+1512766,India Vs Zimbabwe,India,CV Varun,4.0,24,35,1,0,0,8,1,3,8.75
+1512766,India Vs Zimbabwe,India,AR Patel,4.0,24,35,1,2,0,6,2,2,8.75
+1512766,India Vs Zimbabwe,India,S Dube,2.0,12,46,1,4,2,2,3,4,23.0
+1512767,New Zealand Vs England,England,JC Archer,3.0,18,24,0,0,0,9,2,2,8.0
+1512767,New Zealand Vs England,England,LA Dawson,4.0,24,32,1,0,0,7,3,1,8.0
+1512767,New Zealand Vs England,England,SM Curran,1.0,6,10,0,0,0,2,0,1,10.0
+1512767,New Zealand Vs England,England,AU Rashid,4.0,24,28,2,1,0,12,1,2,7.0
+1512767,New Zealand Vs England,England,WG Jacks,4.0,24,23,2,1,0,9,2,0,5.75
+1512767,New Zealand Vs England,England,JG Bethell,1.0,6,13,0,0,0,1,2,0,13.0
+1512767,New Zealand Vs England,England,Rehan Ahmed,3.0,18,28,2,0,0,3,2,1,9.33
+1512767,New Zealand Vs England,New Zealand,MJ Henry,2.3,15,19,1,1,0,9,2,1,7.6
+1512767,New Zealand Vs England,New Zealand,LH Ferguson,2.0,12,14,1,0,0,6,3,0,7.0
+1512767,New Zealand Vs England,New Zealand,MJ Santner,4.0,24,29,0,0,0,10,3,1,7.25
+1512767,New Zealand Vs England,New Zealand,CE McConchie,1.0,6,13,0,0,0,1,2,0,13.0
+1512767,New Zealand Vs England,New Zealand,GD Phillips,4.0,24,43,1,0,0,6,5,2,10.75
+1512767,New Zealand Vs England,New Zealand,R Ravindra,4.0,24,19,3,0,0,11,1,0,4.75
+1512767,New Zealand Vs England,New Zealand,IS Sodhi,2.0,12,21,0,0,0,5,1,2,10.5
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,D Madushanka,4.0,24,33,3,0,0,11,4,1,8.25
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,PVD Chameera,4.0,24,48,1,1,0,3,5,2,12.0
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,M Theekshana,4.0,24,35,0,0,0,8,2,2,8.75
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,MD Shanaka,4.0,24,42,2,0,0,7,6,1,10.5
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,DN Wellalage,3.0,18,37,0,2,0,4,3,2,12.33
+1512768,Pakistan Vs Sri Lanka,Sri Lanka,J Liyanage,1.0,6,14,0,0,0,0,1,1,14.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Shaheen Shah Afridi,4.0,24,48,1,0,0,11,5,4,12.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Naseem Shah,4.0,24,36,1,2,0,8,2,2,9.0
+1512768,Pakistan Vs Sri Lanka,Pakistan,Abrar Ahmed,4.0,24,23,3,1,0,9,1,1,5.75
+1512768,Pakistan Vs Sri Lanka,Pakistan,Usman Tariq,4.0,24,43,0,1,0,3,2,2,10.75
+1512768,Pakistan Vs Sri Lanka,Pakistan,Mohammad Nawaz,2.0,12,21,1,0,0,2,2,1,10.5
+1512768,Pakistan Vs Sri Lanka,Pakistan,Shadab Khan,2.0,12,33,0,2,0,2,0,4,16.5
+1512769,Zimbabwe Vs South Africa,South Africa,GF Linde,3.0,18,22,1,0,0,6,1,1,7.33
+1512769,Zimbabwe Vs South Africa,South Africa,KT Maphaka,4.0,24,21,2,1,0,16,2,1,5.25
+1512769,Zimbabwe Vs South Africa,South Africa,L Ngidi,4.0,24,29,1,1,1,12,2,1,7.25
+1512769,Zimbabwe Vs South Africa,South Africa,A Nortje,4.0,24,29,1,1,0,10,3,1,7.25
+1512769,Zimbabwe Vs South Africa,South Africa,C Bosch,4.0,24,40,2,0,0,6,5,1,10.0
+1512769,Zimbabwe Vs South Africa,South Africa,AK Markram,1.0,6,11,0,0,0,3,1,1,11.0
+1512769,Zimbabwe Vs South Africa,Zimbabwe,Sikandar Raza,4.0,24,29,3,0,0,8,1,2,7.25
+1512769,Zimbabwe Vs South Africa,Zimbabwe,B Muzarabani,3.5,23,32,1,0,1,9,2,2,8.35
+1512769,Zimbabwe Vs South Africa,Zimbabwe,B Evans,3.0,18,22,1,1,0,10,0,2,7.33
+1512769,Zimbabwe Vs South Africa,Zimbabwe,AG Cremer,2.0,12,27,0,0,0,1,0,3,13.5
+1512769,Zimbabwe Vs South Africa,Zimbabwe,WP Masakadza,2.0,12,23,0,1,0,4,1,2,11.5
+1512769,Zimbabwe Vs South Africa,Zimbabwe,RP Burl,2.0,12,12,0,1,0,4,1,0,6.0
+1512769,Zimbabwe Vs South Africa,Zimbabwe,BJ Bennett,1.0,6,9,0,0,0,0,1,0,9.0
+1512770,West Indies Vs India,India,Arshdeep Singh,4.0,24,43,0,7,0,8,3,2,10.75
+1512770,West Indies Vs India,India,HH Pandya,4.0,24,40,1,3,0,11,1,4,10.0
+1512770,West Indies Vs India,India,AR Patel,4.0,24,35,0,0,0,9,4,1,8.75
+1512770,West Indies Vs India,India,JJ Bumrah,4.0,24,36,2,0,0,6,4,1,9.0
+1512770,West Indies Vs India,India,CV Varun,4.0,24,40,1,0,0,5,2,2,10.0
+1512770,West Indies Vs India,West Indies,AJ Hosein,2.0,12,22,1,0,0,6,2,2,11.0
+1512770,West Indies Vs India,West Indies,MW Forde,3.0,18,22,0,2,0,6,3,0,7.33
+1512770,West Indies Vs India,West Indies,JO Holder,4.0,24,38,2,1,0,6,5,1,9.5
+1512770,West Indies Vs India,West Indies,G Motie,2.0,12,18,0,0,0,3,3,0,9.0
+1512770,West Indies Vs India,West Indies,R Shepherd,2.2,14,34,0,3,0,2,3,2,14.57
+1512770,West Indies Vs India,West Indies,S Joseph,4.0,24,42,2,1,0,7,8,0,10.5
+1512770,West Indies Vs India,West Indies,RL Chase,2.0,12,18,0,0,0,3,1,1,9.0
+1512771,South Africa Vs New Zealand,New Zealand,MJ Henry,4.0,24,34,2,7,0,11,1,2,8.5
+1512771,South Africa Vs New Zealand,New Zealand,CE McConchie,1.0,6,9,2,0,0,3,2,0,9.0
+1512771,South Africa Vs New Zealand,New Zealand,LH Ferguson,4.0,24,29,1,1,1,11,1,2,7.25
+1512771,South Africa Vs New Zealand,New Zealand,JDS Neesham,3.0,18,42,1,1,0,4,4,3,14.0
+1512771,South Africa Vs New Zealand,New Zealand,MJ Santner,4.0,24,25,0,2,0,8,1,1,6.25
+1512771,South Africa Vs New Zealand,New Zealand,R Ravindra,4.0,24,29,2,1,0,7,0,2,7.25
+1512771,South Africa Vs New Zealand,South Africa,M Jansen,2.5,17,53,0,0,0,3,6,4,18.71
+1512771,South Africa Vs New Zealand,South Africa,K Rabada,3.0,18,28,1,0,0,5,3,1,9.33
+1512771,South Africa Vs New Zealand,South Africa,L Ngidi,2.0,12,22,0,0,0,3,2,1,11.0
+1512771,South Africa Vs New Zealand,South Africa,C Bosch,2.0,12,35,0,0,0,2,5,2,17.5
+1512771,South Africa Vs New Zealand,South Africa,KA Maharaj,3.0,18,33,0,0,0,5,3,2,11.0
+1512772,India Vs England,England,JC Archer,4.0,24,61,1,2,0,9,3,7,15.25
+1512772,India Vs England,England,WG Jacks,4.0,24,40,2,1,0,7,4,2,10.0
+1512772,India Vs England,England,J Overton,3.0,18,36,0,1,0,3,5,1,12.0
+1512772,India Vs England,England,SM Curran,4.0,24,53,0,4,0,3,4,3,13.25
+1512772,India Vs England,England,AU Rashid,4.0,24,41,2,0,0,9,2,4,10.25
+1512772,India Vs England,England,LA Dawson,1.0,6,19,0,1,0,0,0,2,19.0
+1512772,India Vs England,India,Arshdeep Singh,4.0,24,51,1,5,0,8,7,1,12.75
+1512772,India Vs England,India,HH Pandya,4.0,24,38,2,1,0,8,2,3,9.5
+1512772,India Vs England,India,JJ Bumrah,4.0,24,33,1,1,0,8,3,1,8.25
+1512772,India Vs England,India,CV Varun,4.0,24,64,1,1,0,3,7,4,16.0
+1512772,India Vs England,India,AR Patel,3.0,18,35,1,1,0,5,2,3,11.67
+1512772,India Vs England,India,S Dube,1.0,6,22,0,1,0,0,0,3,22.0
+1512773,India Vs New Zealand,New Zealand,MJ Henry,4.0,24,49,1,4,0,6,0,5,12.25
+1512773,India Vs New Zealand,New Zealand,GD Phillips,1.0,6,5,0,0,0,2,0,0,5.0
+1512773,India Vs New Zealand,New Zealand,JA Duffy,3.0,18,42,0,1,0,2,6,1,14.0
+1512773,India Vs New Zealand,New Zealand,LH Ferguson,2.0,12,48,0,3,0,1,3,5,24.0
+1512773,India Vs New Zealand,New Zealand,MJ Santner,4.0,24,33,0,0,0,7,2,2,8.25
+1512773,India Vs New Zealand,New Zealand,R Ravindra,2.0,12,32,1,0,0,3,2,3,16.0
+1512773,India Vs New Zealand,New Zealand,JDS Neesham,4.0,24,46,3,0,0,8,6,2,11.5
+1512773,India Vs New Zealand,India,Arshdeep Singh,4.0,24,32,0,5,0,11,1,2,8.0
+1512773,India Vs New Zealand,India,HH Pandya,4.0,24,36,1,1,0,6,2,2,9.0
+1512773,India Vs New Zealand,India,AR Patel,3.0,18,27,3,0,0,8,4,1,9.0
+1512773,India Vs New Zealand,India,JJ Bumrah,4.0,24,15,4,1,0,12,0,0,3.75
+1512773,India Vs New Zealand,India,CV Varun,3.0,18,39,1,0,0,4,1,4,13.0
+1512773,India Vs New Zealand,India,Abhishek Sharma,1.0,6,5,1,0,0,1,0,0,5.0
